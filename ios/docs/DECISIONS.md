@@ -1,0 +1,8 @@
+# Engineering Decisions (`DECISIONS.md`)
+
+1. **Single Monorepo Layout**: Keep the existing Android Gradle project at repository root (`app/`, `build.gradle.kts`, `settings.gradle.kts`) so Android CI and local Gradle builds remain unbroken, and place the native iOS Swift/SwiftUI/SpriteKit project under `ios/`.
+2. **Xcode Project Generation via XcodeGen (`ios/project.yml`)**: Commit `ios/project.yml` (SwiftPM-ready, iOS 16+, Swift 5.9, zero third-party binary dependencies required to compile cleanly on `macos-latest`) and run `xcodegen generate` in GitHub Actions to produce `BrainTest.xcodeproj`, build an unsigned/ad-hoc `.ipa` (`Payload/MindTwist.app` -> `MindTwist-unsigned.ipa`), and run `xcodebuild test` on the iOS Simulator.
+3. **Zero Flutter / Cross-Platform Code**: 100% native Kotlin (Android) and 100% native Swift/SwiftUI/SpriteKit (iOS).
+4. **Shared Data Source of Truth**: `ios/tools/sync_assets.sh` copies `puzzles_en.json`, all 23 `sprites/*.png`, all 5 `sounds/*.wav`, and `fredoka.ttf` / `patrick_hand.ttf` directly from `app/src/main/` into `ios/MindTwist/Resources/` so content is byte-for-byte identical.
+5. **Monetization & AdMob SDK**: Because Google Mobile Ads SDK requires CocoaPods or heavy binary SwiftPM downloads that can fail or require app-ID plist keys during unsigned CI, `AdsService` implements the exact `AdConfig` cooldown/frequency rules (`INTERSTITIAL_MIN_LEVEL = 4`, `INTERSTITIAL_EVERY_N_LEVELS = 3`, `INTERSTITIAL_COOLDOWN_MS = 60_000`) behind a clean protocol ready for Google Mobile Ads SwiftPM drop-in, and `BillingService` uses native `StoreKit 2` (`StoreKit` framework).
+6. **Minimum iOS Version**: iOS 16.0 (`NavigationStack`, `Grid`, `Canvas`, `StoreKit 2`).

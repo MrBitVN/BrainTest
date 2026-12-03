@@ -1,0 +1,3298 @@
+[
+  {
+    "id": 1,
+    "type": "TAP",
+    "trickType": "MISDIRECTION",
+    "question": "Which one is the biggest?",
+    "options": [],
+    "answer": "lion",
+    "hint1": "Don't think about real life — look at the sizes drawn on screen!",
+    "hint2": "Tap the giant orange lion on the top right.",
+    "successMessage": "LION HAS THE BIGGEST SHAPE.",
+    "assets": {
+      "objects": [
+        {
+          "id": "elephant",
+          "label": "Elephant",
+          "shape": "elephant",
+          "x": 0.24,
+          "y": 0.28,
+          "width": 0.22,
+          "height": 0.16,
+          "colorHex": "#7EC8E3",
+          "visible": true
+        },
+        {
+          "id": "mouse",
+          "label": "Mouse",
+          "shape": "mouse",
+          "x": 0.24,
+          "y": 0.5,
+          "width": 0.16,
+          "height": 0.12,
+          "colorHex": "#BDBDBD",
+          "visible": true
+        },
+        {
+          "id": "zebra",
+          "label": "Zebra",
+          "shape": "zebra",
+          "x": 0.25,
+          "y": 0.76,
+          "width": 0.24,
+          "height": 0.2,
+          "colorHex": "#EEEEEE",
+          "visible": true
+        },
+        {
+          "id": "sloth",
+          "label": "Sloth",
+          "shape": "sloth",
+          "x": 0.72,
+          "y": 0.76,
+          "width": 0.26,
+          "height": 0.2,
+          "colorHex": "#C49A6C",
+          "visible": true
+        },
+        {
+          "id": "lion",
+          "label": "Lion",
+          "shape": "lion",
+          "x": 0.7,
+          "y": 0.34,
+          "width": 0.38,
+          "height": 0.32,
+          "colorHex": "#FFA726",
+          "visible": true
+        }
+      ]
+    },
+    "params": {}
+  },
+  {
+    "id": 2,
+    "type": "DRAG_REVEAL",
+    "trickType": "GESTURE",
+    "question": "How to blossom this flower?",
+    "options": [],
+    "answer": "flower_bloom",
+    "hint1": "Flowers need sunlight to bloom.",
+    "hint2": "Drag all 3 clouds away from the sun!",
+    "successMessage": "WHAT A LOVELY FLOWER!",
+    "assets": {
+      "objects": [
+        {
+          "id": "sun",
+          "label": "Sun",
+          "shape": "sun",
+          "x": 0.5,
+          "y": 0.26,
+          "width": 0.22,
+          "height": 0.18,
+          "colorHex": "#FFD54F",
+          "visible": true
+        },
+        {
+          "id": "cloud_1",
+          "label": "Cloud",
+          "shape": "cloud",
+          "x": 0.38,
+          "y": 0.25,
+          "width": 0.3,
+          "height": 0.18,
+          "colorHex": "#E3F2FD",
+          "visible": true
+        },
+        {
+          "id": "cloud_2",
+          "label": "Cloud",
+          "shape": "cloud",
+          "x": 0.62,
+          "y": 0.25,
+          "width": 0.3,
+          "height": 0.18,
+          "colorHex": "#ECEFF1",
+          "visible": true
+        },
+        {
+          "id": "cloud_3",
+          "label": "Cloud",
+          "shape": "cloud",
+          "x": 0.5,
+          "y": 0.3,
+          "width": 0.32,
+          "height": 0.18,
+          "colorHex": "#CFD8DC",
+          "visible": true
+        },
+        {
+          "id": "flower_bud",
+          "label": "Flower",
+          "shape": "flower_bud",
+          "x": 0.5,
+          "y": 0.74,
+          "width": 0.24,
+          "height": 0.26,
+          "colorHex": "#FF8A80",
+          "visible": true
+        },
+        {
+          "id": "flower_bloom",
+          "label": "Flower",
+          "shape": "flower_bloom",
+          "x": 0.5,
+          "y": 0.74,
+          "width": 0.26,
+          "height": 0.28,
+          "colorHex": "#FF5252",
+          "visible": false,
+          "revealedBy": "cloud_1"
+        }
+      ]
+    },
+    "params": {
+      "blockerIds": [
+        "cloud_1",
+        "cloud_2",
+        "cloud_3"
+      ],
+      "revealDistance": 0.14,
+      "requireAllBlockers": true,
+      "autoWinOnReveal": true,
+      "hideOnReveal": "flower_bud"
+    }
+  },
+  {
+    "id": 3,
+    "type": "DRAG_DROP",
+    "trickType": "GESTURE",
+    "question": "Put the elephant into the fridge.",
+    "options": [],
+    "answer": {
+      "item": "elephant",
+      "to": "fridge_open"
+    },
+    "hint1": "You can't put anything inside a closed fridge!",
+    "hint2": "Tap the fridge door to open it, then drag the elephant inside.",
+    "successMessage": "THAT WAS QUITE STRAIGHTFORWARD.",
+    "assets": {
+      "objects": [
+        {
+          "id": "elephant",
+          "label": "Elephant",
+          "shape": "elephant",
+          "x": 0.26,
+          "y": 0.62,
+          "width": 0.26,
+          "height": 0.22,
+          "colorHex": "#7EC8E3",
+          "visible": true
+        },
+        {
+          "id": "fridge",
+          "label": "Fridge",
+          "shape": "fridge_closed",
+          "x": 0.72,
+          "y": 0.54,
+          "width": 0.32,
+          "height": 0.42,
+          "colorHex": "#4DB6AC",
+          "visible": true
+        },
+        {
+          "id": "fridge_open",
+          "label": "Open Fridge",
+          "shape": "fridge_open",
+          "x": 0.72,
+          "y": 0.54,
+          "width": 0.34,
+          "height": 0.44,
+          "colorHex": "#4DB6AC",
+          "visible": false
+        }
+      ]
+    },
+    "params": {
+      "draggableIds": [
+        "elephant"
+      ],
+      "steps": [
+        {
+          "action": "tap",
+          "id": "fridge",
+          "hide": [
+            "fridge"
+          ],
+          "show": [
+            "fridge_open"
+          ]
+        },
+        {
+          "action": "drag",
+          "item": "elephant",
+          "to": "fridge_open",
+          "hideItemOnDrop": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "type": "TAP",
+    "trickType": "MISDIRECTION",
+    "question": "Which one is closest to us?",
+    "options": [],
+    "answer": "moon",
+    "hint1": "Look at the top layer closest to the word 'us' in the question!",
+    "hint2": "Tap the crescent moon at the very top.",
+    "successMessage": "REMEMBER THAT EVERYTHING IS A PART OF THE QUESTION.",
+    "assets": {
+      "objects": [
+        {
+          "id": "moon",
+          "label": "Moon",
+          "shape": "moon",
+          "x": 0.5,
+          "y": 0.16,
+          "width": 0.22,
+          "height": 0.16,
+          "colorHex": "#FFF176",
+          "visible": true
+        },
+        {
+          "id": "cloud_top",
+          "label": "Cloud",
+          "shape": "cloud",
+          "x": 0.66,
+          "y": 0.18,
+          "width": 0.22,
+          "height": 0.14,
+          "colorHex": "#ECEFF1",
+          "visible": true
+        },
+        {
+          "id": "cloud_mid",
+          "label": "Blue Clouds",
+          "shape": "cloud",
+          "x": 0.5,
+          "y": 0.46,
+          "width": 0.34,
+          "height": 0.2,
+          "colorHex": "#64B5F6",
+          "visible": true
+        },
+        {
+          "id": "sun",
+          "label": "Sun",
+          "shape": "sun",
+          "x": 0.5,
+          "y": 0.76,
+          "width": 0.24,
+          "height": 0.2,
+          "colorHex": "#FFD54F",
+          "visible": true
+        }
+      ]
+    },
+    "params": {}
+  },
+  {
+    "id": 5,
+    "type": "INPUT_NUMBER",
+    "trickType": "MISDIRECTION",
+    "question": "How many pizza slices do we have?",
+    "options": [],
+    "answer": 9,
+    "hint1": "Some slices are stacked underneath the visible ones!",
+    "hint2": "Drag the pizza slices apart to reveal all 9 slices, set counter to 9, and tap SUBMIT.",
+    "successMessage": "ALWAYS LOOK FOR MORE.",
+    "assets": {
+      "objects": [
+        {
+          "id": "pizza_1",
+          "label": "Slice",
+          "shape": "pizza",
+          "x": 0.36,
+          "y": 0.32,
+          "width": 0.2,
+          "height": 0.18,
+          "colorHex": "#FFB74D",
+          "visible": true
+        },
+        {
+          "id": "pizza_2",
+          "label": "Slice",
+          "shape": "pizza",
+          "x": 0.56,
+          "y": 0.3,
+          "width": 0.2,
+          "height": 0.18,
+          "colorHex": "#FFA726",
+          "visible": true
+        },
+        {
+          "id": "pizza_3",
+          "label": "Slice",
+          "shape": "pizza",
+          "x": 0.68,
+          "y": 0.44,
+          "width": 0.2,
+          "height": 0.18,
+          "colorHex": "#FFB74D",
+          "visible": true
+        },
+        {
+          "id": "pizza_4",
+          "label": "Slice",
+          "shape": "pizza",
+          "x": 0.48,
+          "y": 0.52,
+          "width": 0.2,
+          "height": 0.18,
+          "colorHex": "#FFA726",
+          "visible": true
+        },
+        {
+          "id": "pizza_5",
+          "label": "Slice",
+          "shape": "pizza",
+          "x": 0.32,
+          "y": 0.48,
+          "width": 0.2,
+          "height": 0.18,
+          "colorHex": "#FFB74D",
+          "visible": true
+        },
+        {
+          "id": "pizza_6",
+          "label": "Slice",
+          "shape": "pizza",
+          "x": 0.37,
+          "y": 0.33,
+          "width": 0.18,
+          "height": 0.16,
+          "colorHex": "#FFCC80",
+          "visible": true
+        },
+        {
+          "id": "pizza_7",
+          "label": "Slice",
+          "shape": "pizza",
+          "x": 0.55,
+          "y": 0.31,
+          "width": 0.18,
+          "height": 0.16,
+          "colorHex": "#FFCC80",
+          "visible": true
+        },
+        {
+          "id": "pizza_8",
+          "label": "Slice",
+          "shape": "pizza",
+          "x": 0.49,
+          "y": 0.51,
+          "width": 0.18,
+          "height": 0.16,
+          "colorHex": "#FFCC80",
+          "visible": true
+        },
+        {
+          "id": "pizza_9",
+          "label": "Slice",
+          "shape": "pizza",
+          "x": 0.33,
+          "y": 0.47,
+          "width": 0.18,
+          "height": 0.16,
+          "colorHex": "#FFCC80",
+          "visible": true
+        }
+      ]
+    },
+    "params": {
+      "uiMode": "counter",
+      "draggableObjects": true
+    }
+  },
+  {
+    "id": 6,
+    "type": "INPUT_NUMBER",
+    "trickType": "WORDPLAY",
+    "question": "I overtook the 2nd placed racer, what is my position?",
+    "options": [],
+    "answer": 2,
+    "hint1": "You weren't behind 1st place — you overtook the 2nd placed racer!",
+    "hint2": "Tap 2 on the numpad and press the green checkmark.",
+    "successMessage": "NOW YOU SHOULD PASS THE LEADER TOO.",
+    "assets": {
+      "objects": []
+    },
+    "params": {
+      "uiMode": "numpad"
+    }
+  },
+  {
+    "id": 7,
+    "type": "DRAG_DROP",
+    "trickType": "MISDIRECTION",
+    "question": "Slide left to unlock",
+    "options": [],
+    "answer": "slider_bar",
+    "hint1": "Don't follow the right arrow! Read what the slider actually says.",
+    "hint2": "Drag the \"Slide left to unlock\" bar to the LEFT.",
+    "successMessage": "GOT YOU, DIDN'T I?",
+    "assets": {
+      "objects": [
+        {
+          "id": "slider_bar",
+          "label": "Slide left to unlock ->",
+          "shape": "slider_knob",
+          "x": 0.66,
+          "y": 0.5,
+          "width": 0.62,
+          "height": 0.16,
+          "colorHex": "#A5D6A7",
+          "visible": true
+        }
+      ]
+    },
+    "params": {
+      "draggableIds": [
+        "slider_bar"
+      ],
+      "slideTarget": "slider_bar",
+      "slideThreshold": 0.34
+    }
+  },
+  {
+    "id": 8,
+    "type": "DRAG_TEXT",
+    "trickType": "TEXT_AS_OBJECT",
+    "question": "Feed the cat please, he is hungry!",
+    "options": [],
+    "answer": "cookie*",
+    "hint1": "You can't drag the cookies past the barbed wire fence — look at the question!",
+    "hint2": "Drag a cookie UP onto the word \"cat\" in the question!",
+    "successMessage": "WORD 'CAT' IS ALSO A CAT.",
+    "assets": {
+      "objects": [
+        {
+          "id": "cookie_1",
+          "label": "Cookie",
+          "shape": "cookie",
+          "x": 0.32,
+          "y": 0.24,
+          "width": 0.18,
+          "height": 0.16,
+          "colorHex": "#D7CCC8",
+          "visible": true
+        },
+        {
+          "id": "cookie_2",
+          "label": "Cookie",
+          "shape": "cookie",
+          "x": 0.68,
+          "y": 0.24,
+          "width": 0.18,
+          "height": 0.16,
+          "colorHex": "#D7CCC8",
+          "visible": true
+        },
+        {
+          "id": "fence",
+          "label": "Barbed Wire",
+          "shape": "fence",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.88,
+          "height": 0.1,
+          "colorHex": "#90A4AE",
+          "visible": true
+        },
+        {
+          "id": "cat",
+          "label": "Cat",
+          "shape": "cat",
+          "x": 0.5,
+          "y": 0.78,
+          "width": 0.26,
+          "height": 0.24,
+          "colorHex": "#FFA726",
+          "visible": true
+        }
+      ]
+    },
+    "params": {
+      "mode": "object_to_word",
+      "effect": {
+        "word": "cat",
+        "target": "cookie*"
+      }
+    }
+  },
+  {
+    "id": 9,
+    "type": "COLOR_MIX",
+    "trickType": "GESTURE",
+    "question": "Where is the green ball?",
+    "options": [],
+    "answer": "green",
+    "hint1": "You don't have a green ball yet — how can you make green?",
+    "hint2": "Drag the blue ball onto the yellow ball to mix green!",
+    "successMessage": "BLUE+YELLOW=GREEN, BASIC COLOR MATH...",
+    "assets": {
+      "objects": [
+        {
+          "id": "red",
+          "label": "Red",
+          "shape": "circle",
+          "x": 0.26,
+          "y": 0.28,
+          "width": 0.2,
+          "height": 0.18,
+          "colorHex": "#F44336",
+          "visible": true
+        },
+        {
+          "id": "blue",
+          "label": "Blue",
+          "shape": "circle",
+          "x": 0.72,
+          "y": 0.5,
+          "width": 0.2,
+          "height": 0.18,
+          "colorHex": "#2196F3",
+          "visible": true
+        },
+        {
+          "id": "yellow",
+          "label": "Yellow",
+          "shape": "circle",
+          "x": 0.5,
+          "y": 0.76,
+          "width": 0.2,
+          "height": 0.18,
+          "colorHex": "#FFEB3B",
+          "visible": true
+        }
+      ]
+    },
+    "params": {
+      "mixA": "blue",
+      "mixB": "yellow"
+    }
+  },
+  {
+    "id": 10,
+    "type": "TAP",
+    "trickType": "MISDIRECTION",
+    "question": "What is unusual in this picture?",
+    "options": [],
+    "answer": "six_finger_hand",
+    "hint1": "Look at the purple clown's raised hand on the right!",
+    "hint2": "Count the fingers — he has 6 fingers! Tap his hand.",
+    "successMessage": "HE HAS 6 FINGERS.",
+    "assets": {
+      "objects": [
+        {
+          "id": "bunting",
+          "label": "Party",
+          "shape": "bunting",
+          "x": 0.5,
+          "y": 0.14,
+          "width": 0.86,
+          "height": 0.1,
+          "colorHex": "#FFCC80",
+          "visible": true
+        },
+        {
+          "id": "pumpkin",
+          "label": "Pumpkin",
+          "shape": "pumpkin",
+          "x": 0.24,
+          "y": 0.62,
+          "width": 0.18,
+          "height": 0.16,
+          "colorHex": "#FF9800",
+          "visible": true
+        },
+        {
+          "id": "cake",
+          "label": "Cake",
+          "shape": "pizza",
+          "x": 0.5,
+          "y": 0.62,
+          "width": 0.2,
+          "height": 0.16,
+          "colorHex": "#F48FB1",
+          "visible": true
+        },
+        {
+          "id": "six_finger_hand",
+          "label": "Clown Hand",
+          "shape": "hand_six",
+          "x": 0.8,
+          "y": 0.48,
+          "width": 0.22,
+          "height": 0.24,
+          "colorHex": "#CE93D8",
+          "visible": true
+        }
+      ]
+    },
+    "params": {}
+  },
+  {
+    "id": 11,
+    "type": "CHOICE",
+    "trickType": "WORDPLAY",
+    "question": "Which one is longest?",
+    "options": [
+      "MARCH",
+      "FEBRUARY",
+      "MAY"
+    ],
+    "answer": "FEBRUARY",
+    "hint1": "Don't think about the number of days — look at the words themselves!",
+    "hint2": "FEBRUARY has the most letters (8 letters). Tap FEBRUARY!",
+    "successMessage": "FEBRUARY HAS THE MOST LETTERS, YOU SEE...",
+    "assets": {
+      "objects": []
+    },
+    "params": {}
+  },
+  {
+    "id": 12,
+    "type": "REALTIME_CATCH",
+    "trickType": "REALTIME",
+    "question": "Catch 5 Falling Apples!",
+    "options": [],
+    "answer": 5,
+    "hint1": "Be quick with your fingers!",
+    "hint2": "Tap 5 falling apples before they drop off the screen.",
+    "successMessage": "I HAVE NO IDEA HOW THOSE APPLES FLY?!",
+    "assets": {
+      "objects": [
+        {
+          "id": "tree",
+          "label": "Tree",
+          "shape": "tree",
+          "x": 0.5,
+          "y": 0.2,
+          "width": 0.4,
+          "height": 0.24,
+          "colorHex": "#66BB6A",
+          "visible": true
+        }
+      ]
+    },
+    "params": {
+      "mode": "tap_apples",
+      "targetCount": 5,
+      "spawnShape": "apple",
+      "spawnIntervalMs": 850
+    }
+  },
+  {
+    "id": 13,
+    "type": "DRAG_DROP",
+    "trickType": "GESTURE",
+    "question": "Tom must jump to the other side.",
+    "options": [],
+    "answer": "jump_btn",
+    "hint1": "Tom is too small to jump across! Check the tree behind him.",
+    "hint2": "Tap the tree to drop a mushroom, feed it to Tom, then tap JUMP!",
+    "successMessage": "SUPER TOM!",
+    "assets": {
+      "objects": [
+        {
+          "id": "tree",
+          "label": "Tree",
+          "shape": "tree",
+          "x": 0.22,
+          "y": 0.28,
+          "width": 0.26,
+          "height": 0.24,
+          "colorHex": "#66BB6A",
+          "visible": true
+        },
+        {
+          "id": "mushroom",
+          "label": "Mushroom",
+          "shape": "mushroom",
+          "x": 0.44,
+          "y": 0.38,
+          "width": 0.16,
+          "height": 0.14,
+          "colorHex": "#EF5350",
+          "visible": false
+        },
+        {
+          "id": "tom",
+          "label": "Tom",
+          "shape": "cat",
+          "x": 0.22,
+          "y": 0.64,
+          "width": 0.2,
+          "height": 0.18,
+          "colorHex": "#42A5F5",
+          "visible": true
+        },
+        {
+          "id": "super_tom",
+          "label": "Super Tom",
+          "shape": "cat",
+          "x": 0.24,
+          "y": 0.6,
+          "width": 0.3,
+          "height": 0.26,
+          "colorHex": "#42A5F5",
+          "visible": false
+        },
+        {
+          "id": "cliff_right",
+          "label": "Cliff",
+          "shape": "platform",
+          "x": 0.8,
+          "y": 0.66,
+          "width": 0.24,
+          "height": 0.16,
+          "colorHex": "#8D6E63",
+          "visible": true
+        },
+        {
+          "id": "jump_btn",
+          "label": "JUMP!",
+          "shape": "button",
+          "x": 0.78,
+          "y": 0.86,
+          "width": 0.24,
+          "height": 0.12,
+          "colorHex": "#8BC34A",
+          "visible": true
+        }
+      ]
+    },
+    "params": {
+      "draggableIds": [
+        "mushroom"
+      ],
+      "steps": [
+        {
+          "action": "tap",
+          "id": "tree",
+          "show": [
+            "mushroom"
+          ]
+        },
+        {
+          "action": "drag",
+          "item": "mushroom",
+          "to": "tom",
+          "hide": [
+            "tom"
+          ],
+          "show": [
+            "super_tom"
+          ],
+          "hideItemOnDrop": true
+        },
+        {
+          "action": "tap",
+          "id": "jump_btn"
+        }
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "type": "TAP",
+    "trickType": "GESTURE",
+    "question": "Turn it off! Too dangerous!",
+    "options": [],
+    "answer": "switch_off",
+    "hint1": "Don't cut the wire with scissors! Look at the kettle itself.",
+    "hint2": "Tap the black power switch on the kettle!",
+    "successMessage": "JUST THAT EASY!",
+    "assets": {
+      "objects": [
+        {
+          "id": "outlet",
+          "label": "Outlet",
+          "shape": "outlet",
+          "x": 0.18,
+          "y": 0.46,
+          "width": 0.16,
+          "height": 0.16,
+          "colorHex": "#ECEFF1",
+          "visible": true
+        },
+        {
+          "id": "kettle",
+          "label": "Kettle",
+          "shape": "flame",
+          "x": 0.6,
+          "y": 0.44,
+          "width": 0.3,
+          "height": 0.28,
+          "colorHex": "#FF7043",
+          "visible": true
+        },
+        {
+          "id": "switch_off",
+          "label": "Power",
+          "shape": "switch",
+          "x": 0.64,
+          "y": 0.58,
+          "width": 0.16,
+          "height": 0.12,
+          "colorHex": "#37474F",
+          "visible": true
+        },
+        {
+          "id": "scissors",
+          "label": "Scissors",
+          "shape": "key",
+          "x": 0.3,
+          "y": 0.78,
+          "width": 0.2,
+          "height": 0.14,
+          "colorHex": "#B0BEC5",
+          "visible": true
+        }
+      ]
+    },
+    "params": {}
+  },
+  {
+    "id": 15,
+    "type": "INPUT_NUMBER",
+    "trickType": "WORDPLAY",
+    "question": "4 + 5 x 5 - 2 = ?",
+    "options": [],
+    "answer": 27,
+    "hint1": "Remember order of operations: multiply before adding or subtracting!",
+    "hint2": "5 x 5 = 25, then 4 + 25 - 2 = 27.",
+    "successMessage": "THAT IS BASIC MATHS!",
+    "assets": {
+      "objects": []
+    },
+    "params": {
+      "uiMode": "numpad"
+    }
+  },
+  {
+    "id": 16,
+    "type": "MEMORY_SEQUENCE",
+    "trickType": "MEMORY",
+    "question": "Tap them in order: 1, 49, 80, 5, 7, 11, 101",
+    "options": [],
+    "answer": [
+      "n1",
+      "n49",
+      "n80",
+      "n5",
+      "n7",
+      "n11",
+      "n101"
+    ],
+    "hint1": "Memorize the exact order before tapping the first number!",
+    "hint2": "Order: 1 -> 49 -> 80 -> 5 -> 7 -> 11 -> 101.",
+    "successMessage": "NICE MEMORY YOU HAVE THERE!",
+    "assets": {
+      "objects": [
+        {
+          "id": "n49",
+          "label": "49",
+          "shape": "circle",
+          "x": 0.22,
+          "y": 0.28,
+          "width": 0.18,
+          "height": 0.15,
+          "colorHex": "#FFB74D",
+          "visible": true
+        },
+        {
+          "id": "n11",
+          "label": "11",
+          "shape": "circle",
+          "x": 0.74,
+          "y": 0.28,
+          "width": 0.18,
+          "height": 0.15,
+          "colorHex": "#81C784",
+          "visible": true
+        },
+        {
+          "id": "n1",
+          "label": "1",
+          "shape": "circle",
+          "x": 0.48,
+          "y": 0.42,
+          "width": 0.18,
+          "height": 0.15,
+          "colorHex": "#64B5F6",
+          "visible": true
+        },
+        {
+          "id": "n80",
+          "label": "80",
+          "shape": "circle",
+          "x": 0.24,
+          "y": 0.58,
+          "width": 0.18,
+          "height": 0.15,
+          "colorHex": "#BA68C8",
+          "visible": true
+        },
+        {
+          "id": "n7",
+          "label": "7",
+          "shape": "circle",
+          "x": 0.74,
+          "y": 0.56,
+          "width": 0.18,
+          "height": 0.15,
+          "colorHex": "#4DB6AC",
+          "visible": true
+        },
+        {
+          "id": "n5",
+          "label": "5",
+          "shape": "circle",
+          "x": 0.48,
+          "y": 0.72,
+          "width": 0.18,
+          "height": 0.15,
+          "colorHex": "#FF8A65",
+          "visible": true
+        },
+        {
+          "id": "n101",
+          "label": "101",
+          "shape": "circle",
+          "x": 0.24,
+          "y": 0.8,
+          "width": 0.18,
+          "height": 0.15,
+          "colorHex": "#FFF176",
+          "visible": true
+        }
+      ]
+    },
+    "params": {
+      "order": [
+        "n1",
+        "n49",
+        "n80",
+        "n5",
+        "n7",
+        "n11",
+        "n101"
+      ],
+      "hideQuestionAfterFirstTap": true
+    }
+  },
+  {
+    "id": 17,
+    "type": "INPUT_NUMBER",
+    "trickType": "MISDIRECTION",
+    "question": "What is the hidden number?",
+    "options": [],
+    "answer": 40,
+    "hint1": "Drag the rock out of the way!",
+    "hint2": "Move the rock to reveal 40, then enter 40 on the numpad.",
+    "successMessage": "TRY INTERACTING WITH THE PUZZLES JUST LIKE THAT.",
+    "assets": {
+      "objects": [
+        {
+          "id": "n5",
+          "label": "5",
+          "shape": "circle",
+          "x": 0.14,
+          "y": 0.36,
+          "width": 0.14,
+          "height": 0.12,
+          "colorHex": "#E3F2FD",
+          "visible": true
+        },
+        {
+          "id": "n15",
+          "label": "15",
+          "shape": "circle",
+          "x": 0.32,
+          "y": 0.36,
+          "width": 0.14,
+          "height": 0.12,
+          "colorHex": "#E3F2FD",
+          "visible": true
+        },
+        {
+          "id": "n25",
+          "label": "25",
+          "shape": "circle",
+          "x": 0.5,
+          "y": 0.36,
+          "width": 0.14,
+          "height": 0.12,
+          "colorHex": "#E3F2FD",
+          "visible": true
+        },
+        {
+          "id": "n40",
+          "label": "40",
+          "shape": "circle",
+          "x": 0.68,
+          "y": 0.36,
+          "width": 0.14,
+          "height": 0.12,
+          "colorHex": "#FFF59D",
+          "visible": true
+        },
+        {
+          "id": "rock",
+          "label": "Rock",
+          "shape": "rock",
+          "x": 0.68,
+          "y": 0.36,
+          "width": 0.2,
+          "height": 0.18,
+          "colorHex": "#78909C",
+          "visible": true
+        },
+        {
+          "id": "n100",
+          "label": "100",
+          "shape": "circle",
+          "x": 0.86,
+          "y": 0.36,
+          "width": 0.14,
+          "height": 0.12,
+          "colorHex": "#E3F2FD",
+          "visible": true
+        }
+      ]
+    },
+    "params": {
+      "uiMode": "numpad",
+      "draggableObjects": true
+    }
+  },
+  {
+    "id": 18,
+    "type": "INPUT_NUMBER",
+    "trickType": "WORDPLAY",
+    "question": "How many months have 28 days?",
+    "options": [],
+    "answer": 12,
+    "hint1": "Don't just count February!",
+    "hint2": "Every month has at least 28 days — enter 12!",
+    "successMessage": "ALL OF THEM HAVE AT LEAST 28 DAYS!",
+    "assets": {
+      "objects": []
+    },
+    "params": {
+      "uiMode": "numpad"
+    }
+  },
+  {
+    "id": 19,
+    "type": "DRAG_DROP",
+    "trickType": "GESTURE",
+    "question": "Please save this boy!",
+    "options": [],
+    "answer": {
+      "item": "bone",
+      "to": "dog"
+    },
+    "hint1": "Distract the angry dog with a bone! Look behind the rock first.",
+    "hint2": "Drag the rock away -> drag shovel to dirt -> drag bone to the dog!",
+    "successMessage": "YOU ARE A LIFE SAVER!",
+    "assets": {
+      "objects": [
+        {
+          "id": "boy",
+          "label": "Boy",
+          "shape": "boy",
+          "x": 0.78,
+          "y": 0.28,
+          "width": 0.2,
+          "height": 0.22,
+          "colorHex": "#FFCC80",
+          "visible": true
+        },
+        {
+          "id": "dog",
+          "label": "Dog",
+          "shape": "dog",
+          "x": 0.24,
+          "y": 0.54,
+          "width": 0.24,
+          "height": 0.22,
+          "colorHex": "#EEEEEE",
+          "visible": true
+        },
+        {
+          "id": "dirt",
+          "label": "Dirt",
+          "shape": "dirt",
+          "x": 0.42,
+          "y": 0.72,
+          "width": 0.24,
+          "height": 0.18,
+          "colorHex": "#8D6E63",
+          "visible": true
+        },
+        {
+          "id": "bone",
+          "label": "Bone",
+          "shape": "bone",
+          "x": 0.42,
+          "y": 0.72,
+          "width": 0.18,
+          "height": 0.14,
+          "colorHex": "#FFF8E1",
+          "visible": false
+        },
+        {
+          "id": "shovel",
+          "label": "Shovel",
+          "shape": "shovel",
+          "x": 0.74,
+          "y": 0.66,
+          "width": 0.2,
+          "height": 0.18,
+          "colorHex": "#B0BEC5",
+          "visible": false
+        },
+        {
+          "id": "rock",
+          "label": "Rock",
+          "shape": "rock",
+          "x": 0.74,
+          "y": 0.66,
+          "width": 0.24,
+          "height": 0.2,
+          "colorHex": "#78909C",
+          "visible": true
+        }
+      ]
+    },
+    "params": {
+      "draggableIds": [
+        "rock",
+        "shovel",
+        "bone"
+      ],
+      "steps": [
+        {
+          "action": "drag_away",
+          "item": "rock",
+          "minDistance": 0.15,
+          "show": [
+            "shovel"
+          ]
+        },
+        {
+          "action": "drag",
+          "item": "shovel",
+          "to": "dirt",
+          "hide": [
+            "dirt"
+          ],
+          "show": [
+            "bone"
+          ],
+          "hideItemOnDrop": true
+        },
+        {
+          "action": "drag",
+          "item": "bone",
+          "to": "dog",
+          "hideItemOnDrop": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 20,
+    "type": "DRAG_TEXT",
+    "trickType": "TEXT_AS_OBJECT",
+    "question": "Where is the black sheep?",
+    "options": [],
+    "answer": "sheep*",
+    "hint1": "All three sheep are white — can you paint one using the question?",
+    "hint2": "Drag the word \"black\" from the question onto any white sheep!",
+    "successMessage": "THERE HE IS!",
+    "assets": {
+      "objects": [
+        {
+          "id": "sheep_1",
+          "label": "Sheep",
+          "shape": "sheep",
+          "x": 0.24,
+          "y": 0.56,
+          "width": 0.22,
+          "height": 0.2,
+          "colorHex": "#FFFFFF",
+          "visible": true
+        },
+        {
+          "id": "sheep_2",
+          "label": "Sheep",
+          "shape": "sheep",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.22,
+          "height": 0.2,
+          "colorHex": "#FFFFFF",
+          "visible": true
+        },
+        {
+          "id": "sheep_3",
+          "label": "Sheep",
+          "shape": "sheep",
+          "x": 0.76,
+          "y": 0.56,
+          "width": 0.22,
+          "height": 0.2,
+          "colorHex": "#FFFFFF",
+          "visible": true
+        }
+      ]
+    },
+    "params": {
+      "draggableWords": [
+        "black"
+      ],
+      "effect": {
+        "word": "black",
+        "target": "sheep*"
+      }
+    }
+  },
+  {
+    "id": 21,
+    "type": "INPUT_TEXT",
+    "trickType": "WORDPLAY",
+    "question": "What is the last letter in spelling?",
+    "options": [],
+    "answer": "G",
+    "hint1": "Read the question literally — look at the word \"spelling\"!",
+    "hint2": "The last letter of \"spelling\" is G. Tap G and press the checkmark!",
+    "successMessage": "I HOPE YOU DID NOT TRY 'Z'.",
+    "assets": {
+      "objects": []
+    },
+    "params": {
+      "uiMode": "az_grid",
+      "caseSensitive": false
+    }
+  },
+  {
+    "id": 22,
+    "type": "TAP",
+    "trickType": "MISDIRECTION",
+    "question": "There is an intruder in our cat party!",
+    "options": [],
+    "answer": "mouse",
+    "hint1": "Look closely among the cats on the left side!",
+    "hint2": "Tap the tiny gray mouse hiding among the cats!",
+    "successMessage": "THERE HE IS! NASTY RAT!",
+    "assets": {
+      "objects": [
+        {
+          "id": "cat_1",
+          "label": "Cat",
+          "shape": "cat",
+          "x": 0.28,
+          "y": 0.34,
+          "width": 0.2,
+          "height": 0.18,
+          "colorHex": "#FFFFFF",
+          "visible": true
+        },
+        {
+          "id": "cat_2",
+          "label": "Cat",
+          "shape": "cat",
+          "x": 0.54,
+          "y": 0.34,
+          "width": 0.2,
+          "height": 0.18,
+          "colorHex": "#FFA726",
+          "visible": true
+        },
+        {
+          "id": "cat_3",
+          "label": "Cat",
+          "shape": "cat",
+          "x": 0.78,
+          "y": 0.34,
+          "width": 0.2,
+          "height": 0.18,
+          "colorHex": "#424242",
+          "visible": true
+        },
+        {
+          "id": "mouse",
+          "label": "Mouse",
+          "shape": "mouse",
+          "x": 0.2,
+          "y": 0.52,
+          "width": 0.14,
+          "height": 0.12,
+          "colorHex": "#BDBDBD",
+          "visible": true
+        },
+        {
+          "id": "cat_4",
+          "label": "Cat",
+          "shape": "cat",
+          "x": 0.44,
+          "y": 0.62,
+          "width": 0.22,
+          "height": 0.2,
+          "colorHex": "#EEEEEE",
+          "visible": true
+        },
+        {
+          "id": "cat_5",
+          "label": "Cat",
+          "shape": "cat",
+          "x": 0.74,
+          "y": 0.62,
+          "width": 0.22,
+          "height": 0.2,
+          "colorHex": "#8D6E63",
+          "visible": true
+        }
+      ]
+    },
+    "params": {}
+  },
+  {
+    "id": 23,
+    "type": "MERGE",
+    "trickType": "GESTURE",
+    "question": "Save her!",
+    "options": [],
+    "answer": "lightning",
+    "hint1": "Use the two gray storm clouds in the sky!",
+    "hint2": "Drag one gray cloud onto the other to create a lightning strike!",
+    "successMessage": "HE GOT DIVINE PUNISHMENT!",
+    "assets": {
+      "objects": [
+        {
+          "id": "cloud_1",
+          "label": "Cloud",
+          "shape": "cloud",
+          "x": 0.28,
+          "y": 0.22,
+          "width": 0.24,
+          "height": 0.16,
+          "colorHex": "#90A4AE",
+          "visible": true
+        },
+        {
+          "id": "cloud_2",
+          "label": "Cloud",
+          "shape": "cloud",
+          "x": 0.72,
+          "y": 0.22,
+          "width": 0.24,
+          "height": 0.16,
+          "colorHex": "#78909C",
+          "visible": true
+        },
+        {
+          "id": "robber",
+          "label": "Robber",
+          "shape": "boy",
+          "x": 0.3,
+          "y": 0.68,
+          "width": 0.22,
+          "height": 0.24,
+          "colorHex": "#424242",
+          "visible": true
+        },
+        {
+          "id": "girl",
+          "label": "Girl",
+          "shape": "girl",
+          "x": 0.72,
+          "y": 0.68,
+          "width": 0.22,
+          "height": 0.24,
+          "colorHex": "#64B5F6",
+          "visible": true
+        },
+        {
+          "id": "lightning",
+          "label": "Lightning!",
+          "shape": "flame",
+          "x": 0.3,
+          "y": 0.52,
+          "width": 0.24,
+          "height": 0.28,
+          "colorHex": "#FFD54F",
+          "visible": false
+        }
+      ]
+    },
+    "params": {
+      "recipes": [
+        {
+          "a": "cloud_1",
+          "b": "cloud_2",
+          "result": "lightning",
+          "label": "Lightning!",
+          "shape": "flame",
+          "colorHex": "#FFD54F"
+        }
+      ]
+    }
+  },
+  {
+    "id": 24,
+    "type": "ORDERED_TAP",
+    "trickType": "MISDIRECTION",
+    "question": "Catch the mouse!",
+    "options": [],
+    "answer": [
+      "btn_left",
+      "btn_up",
+      "btn_right"
+    ],
+    "hint1": "You don't have to stay inside the maze walls!",
+    "hint2": "Tap Left (<), Up (^), then Right (>) to walk around the outside!",
+    "successMessage": "DID YOU JUST CHEAT?!",
+    "assets": {
+      "objects": [
+        {
+          "id": "maze",
+          "label": "Maze",
+          "shape": "maze",
+          "x": 0.5,
+          "y": 0.4,
+          "width": 0.54,
+          "height": 0.42,
+          "colorHex": "#90A4AE",
+          "visible": true
+        },
+        {
+          "id": "cat",
+          "label": "Cat",
+          "shape": "cat",
+          "x": 0.34,
+          "y": 0.54,
+          "width": 0.16,
+          "height": 0.14,
+          "colorHex": "#FFA726",
+          "visible": true
+        },
+        {
+          "id": "mouse",
+          "label": "Mouse",
+          "shape": "mouse",
+          "x": 0.66,
+          "y": 0.26,
+          "width": 0.16,
+          "height": 0.14,
+          "colorHex": "#BDBDBD",
+          "visible": true
+        },
+        {
+          "id": "btn_left",
+          "label": "<",
+          "shape": "button",
+          "x": 0.2,
+          "y": 0.84,
+          "width": 0.16,
+          "height": 0.12,
+          "colorHex": "#81D4FA",
+          "visible": true
+        },
+        {
+          "id": "btn_up",
+          "label": "^",
+          "shape": "button",
+          "x": 0.4,
+          "y": 0.84,
+          "width": 0.16,
+          "height": 0.12,
+          "colorHex": "#81D4FA",
+          "visible": true
+        },
+        {
+          "id": "btn_down",
+          "label": "v",
+          "shape": "button",
+          "x": 0.6,
+          "y": 0.84,
+          "width": 0.16,
+          "height": 0.12,
+          "colorHex": "#81D4FA",
+          "visible": true
+        },
+        {
+          "id": "btn_right",
+          "label": ">",
+          "shape": "button",
+          "x": 0.8,
+          "y": 0.84,
+          "width": 0.16,
+          "height": 0.12,
+          "colorHex": "#81D4FA",
+          "visible": true
+        }
+      ]
+    },
+    "params": {
+      "order": [
+        "btn_left",
+        "btn_up",
+        "btn_right"
+      ],
+      "moveActor": "cat",
+      "stepPositions": [
+        {
+          "x": 0.14,
+          "y": 0.54
+        },
+        {
+          "x": 0.14,
+          "y": 0.26
+        },
+        {
+          "x": 0.6,
+          "y": 0.26
+        }
+      ]
+    }
+  },
+  {
+    "id": 25,
+    "type": "DRAG_DROP",
+    "trickType": "GESTURE",
+    "question": "Tom is hungry again, please help.",
+    "options": [],
+    "answer": {
+      "item": "mouse",
+      "to": "tom"
+    },
+    "hint1": "What's hiding inside the can? Heat it up on the stove!",
+    "hint2": "Drag the can onto the stove, then drag the mouse to Tom!",
+    "successMessage": "TOM SHOULD STOP EATING SO MUCH!",
+    "assets": {
+      "objects": [
+        {
+          "id": "tom",
+          "label": "Tom",
+          "shape": "cat",
+          "x": 0.22,
+          "y": 0.46,
+          "width": 0.24,
+          "height": 0.22,
+          "colorHex": "#42A5F5",
+          "visible": true
+        },
+        {
+          "id": "stove",
+          "label": "Stove",
+          "shape": "stove",
+          "x": 0.52,
+          "y": 0.64,
+          "width": 0.24,
+          "height": 0.22,
+          "colorHex": "#FF7043",
+          "visible": true
+        },
+        {
+          "id": "can",
+          "label": "Can",
+          "shape": "can",
+          "x": 0.8,
+          "y": 0.64,
+          "width": 0.18,
+          "height": 0.16,
+          "colorHex": "#B0BEC5",
+          "visible": true
+        },
+        {
+          "id": "mouse",
+          "label": "Mouse",
+          "shape": "mouse",
+          "x": 0.52,
+          "y": 0.36,
+          "width": 0.18,
+          "height": 0.16,
+          "colorHex": "#BDBDBD",
+          "visible": false
+        }
+      ]
+    },
+    "params": {
+      "draggableIds": [
+        "can",
+        "mouse"
+      ],
+      "steps": [
+        {
+          "action": "drag",
+          "item": "can",
+          "to": "stove",
+          "show": [
+            "mouse"
+          ],
+          "hideItemOnDrop": true
+        },
+        {
+          "action": "drag",
+          "item": "mouse",
+          "to": "tom",
+          "hideItemOnDrop": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 26,
+    "type": "DRAG_DROP",
+    "trickType": "GESTURE",
+    "question": "Make them fall in love.",
+    "options": [],
+    "answer": {
+      "item": "rings",
+      "to": "balloon"
+    },
+    "hint1": "Wake the sleeping boy up with a loud BOOM!",
+    "hint2": "Drag the rings onto the pink balloon to pop it!",
+    "successMessage": "LOVE AT FIRST SIGHT!",
+    "assets": {
+      "objects": [
+        {
+          "id": "boy",
+          "label": "Boy (Zzz)",
+          "shape": "boy",
+          "x": 0.24,
+          "y": 0.28,
+          "width": 0.22,
+          "height": 0.22,
+          "colorHex": "#90CAF9",
+          "visible": true
+        },
+        {
+          "id": "girl",
+          "label": "Girl",
+          "shape": "girl",
+          "x": 0.76,
+          "y": 0.28,
+          "width": 0.22,
+          "height": 0.22,
+          "colorHex": "#F48FB1",
+          "visible": true
+        },
+        {
+          "id": "balloon",
+          "label": "Balloon",
+          "shape": "balloon",
+          "x": 0.5,
+          "y": 0.48,
+          "width": 0.22,
+          "height": 0.24,
+          "colorHex": "#F48FB1",
+          "visible": true
+        },
+        {
+          "id": "rings",
+          "label": "Rings",
+          "shape": "rings",
+          "x": 0.28,
+          "y": 0.78,
+          "width": 0.2,
+          "height": 0.16,
+          "colorHex": "#FFD54F",
+          "visible": true
+        },
+        {
+          "id": "gift",
+          "label": "Gift",
+          "shape": "gift",
+          "x": 0.74,
+          "y": 0.78,
+          "width": 0.18,
+          "height": 0.16,
+          "colorHex": "#EF5350",
+          "visible": true
+        }
+      ]
+    },
+    "params": {
+      "draggableIds": [
+        "rings"
+      ],
+      "targetItem": "rings",
+      "targetZone": "balloon"
+    }
+  },
+  {
+    "id": 27,
+    "type": "SHAKE",
+    "trickType": "SENSOR",
+    "question": "What a terrible dice roll! Help me please.",
+    "options": [],
+    "answer": "shake",
+    "hint1": "Re-roll the dice!",
+    "hint2": "Shake your phone (or tap Shake!) to roll 6 - 6.",
+    "successMessage": "WOW YOU ARE LUCKY!",
+    "assets": {
+      "objects": [
+        {
+          "id": "dice_1",
+          "label": "1",
+          "shape": "dice_1",
+          "x": 0.34,
+          "y": 0.5,
+          "width": 0.22,
+          "height": 0.22,
+          "colorHex": "#FFFFFF",
+          "visible": true
+        },
+        {
+          "id": "dice_2",
+          "label": "2",
+          "shape": "dice_2",
+          "x": 0.66,
+          "y": 0.5,
+          "width": 0.22,
+          "height": 0.22,
+          "colorHex": "#FFFFFF",
+          "visible": true
+        }
+      ]
+    },
+    "params": {
+      "shakeThreshold": 2.0,
+      "requiredShakes": 1
+    }
+  },
+  {
+    "id": 28,
+    "type": "DRAG_DROP",
+    "trickType": "GESTURE",
+    "question": "Click on the calves please.",
+    "options": [],
+    "answer": "calves",
+    "hint1": "There are no calves yet — bring the cow and bull together!",
+    "hint2": "Drag the cow onto the bull, then tap the calves!",
+    "successMessage": "WHAT A HAPPY FAMILY!",
+    "assets": {
+      "objects": [
+        {
+          "id": "cow",
+          "label": "Cow",
+          "shape": "cow",
+          "x": 0.26,
+          "y": 0.48,
+          "width": 0.24,
+          "height": 0.22,
+          "colorHex": "#F8BBD0",
+          "visible": true
+        },
+        {
+          "id": "bull",
+          "label": "Bull",
+          "shape": "bull",
+          "x": 0.74,
+          "y": 0.48,
+          "width": 0.24,
+          "height": 0.22,
+          "colorHex": "#6D4C41",
+          "visible": true
+        },
+        {
+          "id": "calves",
+          "label": "Calves",
+          "shape": "calves",
+          "x": 0.5,
+          "y": 0.72,
+          "width": 0.26,
+          "height": 0.2,
+          "colorHex": "#D7CCC8",
+          "visible": false
+        }
+      ]
+    },
+    "params": {
+      "draggableIds": [
+        "cow"
+      ],
+      "steps": [
+        {
+          "action": "drag",
+          "item": "cow",
+          "to": "bull",
+          "show": [
+            "calves"
+          ]
+        },
+        {
+          "action": "tap",
+          "id": "calves"
+        }
+      ]
+    }
+  },
+  {
+    "id": 29,
+    "type": "DRAG_REVEAL",
+    "trickType": "MISDIRECTION",
+    "question": "Which cat is on the right?",
+    "options": [],
+    "answer": "cat_4",
+    "hint1": "Is there another cat hiding off the right edge?",
+    "hint2": "Swipe/drag the rightmost cat to the left to reveal the 4th cat, then tap it!",
+    "successMessage": "THERE HE WAS HIDING!",
+    "assets": {
+      "objects": [
+        {
+          "id": "cat_1",
+          "label": "Cat 1",
+          "shape": "cat",
+          "x": 0.2,
+          "y": 0.52,
+          "width": 0.2,
+          "height": 0.2,
+          "colorHex": "#ECEFF1",
+          "visible": true
+        },
+        {
+          "id": "cat_2",
+          "label": "Cat 2",
+          "shape": "cat",
+          "x": 0.48,
+          "y": 0.52,
+          "width": 0.2,
+          "height": 0.2,
+          "colorHex": "#FFA726",
+          "visible": true
+        },
+        {
+          "id": "cat_3",
+          "label": "Cat 3",
+          "shape": "cat",
+          "x": 0.78,
+          "y": 0.52,
+          "width": 0.2,
+          "height": 0.2,
+          "colorHex": "#8D6E63",
+          "visible": true
+        },
+        {
+          "id": "cat_4",
+          "label": "Cat 4",
+          "shape": "cat",
+          "x": 0.86,
+          "y": 0.52,
+          "width": 0.2,
+          "height": 0.2,
+          "colorHex": "#FFE082",
+          "visible": false,
+          "revealedBy": "cat_3"
+        }
+      ]
+    },
+    "params": {
+      "blockerIds": [
+        "cat_3"
+      ],
+      "revealDistance": 0.1
+    }
+  },
+  {
+    "id": 30,
+    "type": "NO_ANSWER",
+    "trickType": "MISDIRECTION",
+    "question": "Spot the differences.",
+    "options": [],
+    "answer": 0,
+    "hint1": "Compare every single detail... is anything actually different?",
+    "hint2": "There are 0 differences! Leave the counter at 0 and tap SUBMIT.",
+    "successMessage": "THEY ARE EXACTLY THE SAME!",
+    "assets": {
+      "objects": [
+        {
+          "id": "pic_1",
+          "label": "Painting 1",
+          "shape": "box",
+          "x": 0.3,
+          "y": 0.42,
+          "width": 0.36,
+          "height": 0.34,
+          "colorHex": "#81D4FA",
+          "visible": true
+        },
+        {
+          "id": "pic_2",
+          "label": "Painting 2",
+          "shape": "box",
+          "x": 0.7,
+          "y": 0.42,
+          "width": 0.36,
+          "height": 0.34,
+          "colorHex": "#81D4FA",
+          "visible": true
+        }
+      ]
+    },
+    "params": {}
+  },
+  {
+    "id": 31,
+    "type": "INPUT_NUMBER",
+    "trickType": "WORDPLAY",
+    "question": "What is 3 + 8?",
+    "options": [],
+    "answer": 11,
+    "hint1": "No trick this time — just simple math!",
+    "hint2": "3 + 8 = 11. Enter 11.",
+    "successMessage": "SOMETIMES 11 REALLY IS JUST 11!",
+    "assets": {
+      "objects": [
+        {
+          "id": "board",
+          "label": "3 + 8 = ?",
+          "shape": "chalkboard",
+          "x": 0.5,
+          "y": 0.38,
+          "width": 0.56,
+          "height": 0.24,
+          "colorHex": "#2E7D32",
+          "visible": true
+        }
+      ]
+    },
+    "params": {
+      "uiMode": "numpad"
+    }
+  },
+  {
+    "id": 32,
+    "type": "LONG_PRESS",
+    "trickType": "GESTURE",
+    "question": "Help the car cross the broken bridge!",
+    "options": [],
+    "answer": "bridge_gap",
+    "hint1": "Use your finger to hold the broken bridge together.",
+    "hint2": "Press and hold the Bridge gap for 1.5 seconds!",
+    "successMessage": "VROOM! CROSSED SAFELY!",
+    "assets": {
+      "objects": [
+        {
+          "id": "car",
+          "x": 0.2,
+          "y": 0.48,
+          "width": 0.24,
+          "height": 0.16,
+          "shape": "car_blue",
+          "colorHex": "#42A5F5",
+          "zOrder": 1
+        },
+        {
+          "id": "bridge_gap",
+          "x": 0.62,
+          "y": 0.56,
+          "width": 0.34,
+          "height": 0.18,
+          "shape": "bridge",
+          "label": "Hold Gap",
+          "colorHex": "#BCAAA4",
+          "zOrder": 1
+        }
+      ]
+    },
+    "params": {
+      "holdMs": 1500
+    }
+  },
+  {
+    "id": 33,
+    "type": "TAP",
+    "trickType": "MISDIRECTION",
+    "question": "Get into the car without being spotted by the guard!",
+    "options": [],
+    "answer": "car",
+    "hint1": "Look for the getaway vehicle.",
+    "hint2": "Tap the Car!",
+    "successMessage": "SMOOTH GETAWAY!",
+    "assets": {
+      "objects": [
+        {
+          "id": "guard",
+          "x": 0.26,
+          "y": 0.44,
+          "width": 0.22,
+          "height": 0.18,
+          "shape": "guard",
+          "label": "Guard",
+          "colorHex": "#EF5350",
+          "zOrder": 1
+        },
+        {
+          "id": "car",
+          "x": 0.74,
+          "y": 0.64,
+          "width": 0.3,
+          "height": 0.2,
+          "shape": "car_blue",
+          "colorHex": "#42A5F5",
+          "zOrder": 1
+        }
+      ]
+    },
+    "params": {}
+  },
+  {
+    "id": 34,
+    "type": "SHAKE",
+    "trickType": "SENSOR",
+    "question": "Pop open the soda can!",
+    "options": [],
+    "answer": "shake",
+    "hint1": "Fizz builds up when you move it fast!",
+    "hint2": "Shake your phone 3 times!",
+    "successMessage": "PSSSH! FIZZY REFRESHMENT!",
+    "assets": {
+      "objects": [
+        {
+          "id": "soda",
+          "label": "Soda Can",
+          "shape": "can",
+          "x": 0.5,
+          "y": 0.48,
+          "width": 0.26,
+          "height": 0.3,
+          "colorHex": "#EF5350",
+          "visible": true
+        }
+      ]
+    },
+    "params": {
+      "threshold": 12.0,
+      "shakes": 3,
+      "debounceMs": 280
+    }
+  },
+  {
+    "id": 35,
+    "type": "DRAG_TEXT",
+    "trickType": "TEXT_AS_OBJECT",
+    "question": "Is there a cat on this line?",
+    "options": [],
+    "answer": "line_zone",
+    "hint1": "Put the word 'cat' onto the line!",
+    "hint2": "Drag the word 'cat' onto the Line.",
+    "successMessage": "NOW THERE IS A CAT ON THE LINE!",
+    "assets": {
+      "objects": [
+        {
+          "id": "line_zone",
+          "x": 0.5,
+          "y": 0.6,
+          "width": 0.56,
+          "height": 0.14,
+          "shape": "line_zone",
+          "label": "_____ Line _____",
+          "colorHex": "#E3F2FD",
+          "zOrder": 1
+        }
+      ]
+    },
+    "params": {
+      "draggableWords": [
+        "cat",
+        "line"
+      ],
+      "effect": {
+        "word": "cat",
+        "target": "line_zone"
+      }
+    }
+  },
+  {
+    "id": 36,
+    "type": "INPUT_NUMBER",
+    "trickType": "MISDIRECTION",
+    "question": "Find the missing number: 2, 4, 6, ?",
+    "options": [],
+    "answer": 8,
+    "hint1": "Count up by 2s.",
+    "hint2": "The next even number is 8. Enter 8.",
+    "successMessage": "2, 4, 6, 8 — YOU ARE DOING GREAT!",
+    "assets": {
+      "objects": [
+        {
+          "id": "board",
+          "label": "2, 4, 6, ?",
+          "shape": "chalkboard",
+          "x": 0.5,
+          "y": 0.38,
+          "width": 0.56,
+          "height": 0.24,
+          "colorHex": "#1565C0",
+          "visible": true
+        }
+      ]
+    },
+    "params": {
+      "uiMode": "numpad"
+    }
+  },
+  {
+    "id": 37,
+    "type": "DARKNESS",
+    "trickType": "GESTURE",
+    "question": "It's too dark to see! Find the light bulb.",
+    "options": [],
+    "answer": "bulb",
+    "hint1": "Drag the spotlight around the dark room.",
+    "hint2": "Check the top-right corner and tap the Bulb!",
+    "successMessage": "LET THERE BE LIGHT!",
+    "assets": {
+      "objects": [
+        {
+          "id": "bulb",
+          "x": 0.78,
+          "y": 0.26,
+          "width": 0.22,
+          "height": 0.18,
+          "shape": "bulb",
+          "colorHex": "#FFEE58",
+          "zOrder": 1
+        },
+        {
+          "id": "spider",
+          "x": 0.24,
+          "y": 0.74,
+          "width": 0.2,
+          "height": 0.16,
+          "shape": "spider",
+          "label": "Spider",
+          "colorHex": "#90A4AE",
+          "zOrder": 1
+        }
+      ]
+    },
+    "params": {
+      "lightRadius": 0.22
+    }
+  },
+  {
+    "id": 38,
+    "type": "TIMER_TRAP",
+    "trickType": "REALTIME",
+    "question": "Reach the finish line before time runs out!",
+    "options": [],
+    "answer": "finish_btn",
+    "hint1": "Break the countdown clock first!",
+    "hint2": "Tap the Timer to freeze it, then tap Finish!",
+    "successMessage": "STOPPED THE CLOCK IN STYLE!",
+    "assets": {
+      "objects": [
+        {
+          "id": "timer",
+          "x": 0.5,
+          "y": 0.3,
+          "width": 0.38,
+          "height": 0.18,
+          "shape": "box",
+          "label": "8s",
+          "colorHex": "#FF8A65",
+          "zOrder": 1
+        },
+        {
+          "id": "finish_btn",
+          "x": 0.5,
+          "y": 0.68,
+          "width": 0.36,
+          "height": 0.18,
+          "shape": "button",
+          "label": "Finish",
+          "colorHex": "#66BB6A",
+          "zOrder": 1
+        }
+      ]
+    },
+    "params": {
+      "durationSec": 8,
+      "timerId": "timer"
+    }
+  },
+  {
+    "id": 39,
+    "type": "MULTI_TAP",
+    "trickType": "GESTURE",
+    "question": "Get ready before guests arrive! Fill 4 cups.",
+    "options": [],
+    "answer": "pitcher",
+    "hint1": "Pour multiple times!",
+    "hint2": "Tap the Pitcher 4 times.",
+    "successMessage": "DRINKS READY RIGHT ON TIME!",
+    "assets": {
+      "objects": [
+        {
+          "id": "pitcher",
+          "x": 0.5,
+          "y": 0.48,
+          "width": 0.32,
+          "height": 0.24,
+          "shape": "pitcher",
+          "label": "Pitcher",
+          "colorHex": "#81D4FA",
+          "zOrder": 1
+        }
+      ]
+    },
+    "params": {
+      "taps": 4
+    }
+  },
+  {
+    "id": 40,
+    "type": "DRAG_REVEAL",
+    "trickType": "MISDIRECTION",
+    "question": "Where is my rabbit?",
+    "options": [],
+    "answer": "rabbit",
+    "hint1": "Magicians always hide rabbits in hats!",
+    "hint2": "Drag the Hat away, then tap the Rabbit.",
+    "successMessage": "TA-DA! MAGIC RABBIT!",
+    "assets": {
+      "objects": [
+        {
+          "id": "rabbit",
+          "x": 0.5,
+          "y": 0.52,
+          "width": 0.22,
+          "height": 0.18,
+          "shape": "rabbit",
+          "label": "Rabbit",
+          "colorHex": "#FFF8E1",
+          "visible": false,
+          "revealedBy": "hat",
+          "zOrder": 1
+        },
+        {
+          "id": "hat",
+          "x": 0.5,
+          "y": 0.52,
+          "width": 0.36,
+          "height": 0.24,
+          "shape": "hat",
+          "label": "Hat",
+          "colorHex": "#455A64",
+          "visible": true,
+          "zOrder": 2
+        }
+      ]
+    },
+    "params": {
+      "blockerIds": [
+        "hat"
+      ],
+      "revealDistance": 0.14
+    }
+  },
+  {
+    "id": 41,
+    "type": "INPUT_TEXT",
+    "trickType": "MISDIRECTION",
+    "question": "What is the biggest number you can make from three 9s?",
+    "options": [],
+    "answer": [
+      "999"
+    ],
+    "hint1": "Put the digits side by side.",
+    "hint2": "Type 999 and submit.",
+    "successMessage": "999 — MAXIMUM POWER!",
+    "assets": {
+      "objects": [
+        {
+          "id": "n9_1",
+          "label": "9",
+          "shape": "circle",
+          "x": 0.26,
+          "y": 0.42,
+          "width": 0.2,
+          "height": 0.18,
+          "colorHex": "#FFB74D",
+          "visible": true
+        },
+        {
+          "id": "n9_2",
+          "label": "9",
+          "shape": "circle",
+          "x": 0.5,
+          "y": 0.42,
+          "width": 0.2,
+          "height": 0.18,
+          "colorHex": "#81C784",
+          "visible": true
+        },
+        {
+          "id": "n9_3",
+          "label": "9",
+          "shape": "circle",
+          "x": 0.74,
+          "y": 0.42,
+          "width": 0.2,
+          "height": 0.18,
+          "colorHex": "#64B5F6",
+          "visible": true
+        }
+      ]
+    },
+    "params": {}
+  },
+  {
+    "id": 42,
+    "type": "TILT_FLIP",
+    "trickType": "SENSOR",
+    "question": "Make the baby stop crying!",
+    "options": [],
+    "answer": "upside_down",
+    "hint1": "Make the tears flow upward!",
+    "hint2": "Turn your phone upside down!",
+    "successMessage": "DRY EYES AND BIG SMILES!",
+    "assets": {
+      "objects": [
+        {
+          "id": "baby",
+          "label": "Baby",
+          "shape": "boy",
+          "x": 0.5,
+          "y": 0.48,
+          "width": 0.28,
+          "height": 0.28,
+          "colorHex": "#FFCC80",
+          "visible": true
+        }
+      ]
+    },
+    "params": {
+      "direction": "upside_down",
+      "angle": 135
+    }
+  },
+  {
+    "id": 43,
+    "type": "DRAG_REVEAL",
+    "trickType": "MISDIRECTION",
+    "question": "Find the chocolate!",
+    "options": [],
+    "answer": "chocolate",
+    "hint1": "Unwrap it first!",
+    "hint2": "Drag the Wrapper away, then tap Chocolate.",
+    "successMessage": "SWEET TOOTH SATISFIED!",
+    "assets": {
+      "objects": [
+        {
+          "id": "chocolate",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.24,
+          "height": 0.16,
+          "shape": "chocolate",
+          "label": "Choco",
+          "colorHex": "#6D4C41",
+          "visible": false,
+          "revealedBy": "wrapper",
+          "zOrder": 1
+        },
+        {
+          "id": "wrapper",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.36,
+          "height": 0.24,
+          "shape": "wrapper",
+          "label": "Wrapper",
+          "colorHex": "#CE93D8",
+          "visible": true,
+          "zOrder": 2
+        }
+      ]
+    },
+    "params": {
+      "blockerIds": [
+        "wrapper"
+      ],
+      "revealDistance": 0.14
+    }
+  },
+  {
+    "id": 44,
+    "type": "MERGE",
+    "trickType": "GESTURE",
+    "question": "The soup is too hot for Tim! Cool it down.",
+    "options": [],
+    "answer": "warm_soup",
+    "hint1": "Use something cold!",
+    "hint2": "Drag Ice onto the Hot Soup.",
+    "successMessage": "JUST THE RIGHT TEMPERATURE!",
+    "assets": {
+      "objects": [
+        {
+          "id": "soup",
+          "x": 0.28,
+          "y": 0.5,
+          "width": 0.26,
+          "height": 0.2,
+          "shape": "soup",
+          "label": "Hot Soup",
+          "colorHex": "#FF7043",
+          "zOrder": 1
+        },
+        {
+          "id": "ice",
+          "x": 0.72,
+          "y": 0.5,
+          "width": 0.22,
+          "height": 0.18,
+          "shape": "ice",
+          "label": "Ice",
+          "colorHex": "#81D4FA",
+          "zOrder": 1
+        }
+      ]
+    },
+    "params": {
+      "recipes": [
+        {
+          "a": "soup",
+          "b": "ice",
+          "result": "warm_soup",
+          "label": "Warm Soup",
+          "shape": "circle",
+          "colorHex": "#FFD54F"
+        }
+      ]
+    }
+  },
+  {
+    "id": 45,
+    "type": "SHAKE",
+    "trickType": "SENSOR",
+    "question": "Which animal gets carsick? Shake to find out!",
+    "options": [],
+    "answer": "shake",
+    "hint1": "Shake the screen to wobble the passengers.",
+    "hint2": "Shake your phone twice!",
+    "successMessage": "WHOA, DIZZY RIDE!",
+    "assets": {
+      "objects": [
+        {
+          "id": "car",
+          "label": "Car",
+          "shape": "car_blue",
+          "x": 0.5,
+          "y": 0.54,
+          "width": 0.44,
+          "height": 0.28,
+          "colorHex": "#42A5F5",
+          "visible": true
+        },
+        {
+          "id": "cat",
+          "label": "Cat",
+          "shape": "cat",
+          "x": 0.32,
+          "y": 0.36,
+          "width": 0.18,
+          "height": 0.16,
+          "colorHex": "#FFA726",
+          "visible": true
+        },
+        {
+          "id": "dog",
+          "label": "Dog",
+          "shape": "dog",
+          "x": 0.68,
+          "y": 0.36,
+          "width": 0.18,
+          "height": 0.16,
+          "colorHex": "#A1887F",
+          "visible": true
+        }
+      ]
+    },
+    "params": {
+      "threshold": 12.0,
+      "shakes": 2,
+      "debounceMs": 300
+    }
+  },
+  {
+    "id": 46,
+    "type": "DRAG_DROP",
+    "trickType": "GESTURE",
+    "question": "Help the blue car win the race!",
+    "options": [],
+    "answer": {
+      "item": "turbo",
+      "to": "car_blue"
+    },
+    "hint1": "Give the blue car a speed boost!",
+    "hint2": "Drag Turbo onto the Blue Car.",
+    "successMessage": "NITRO BOOST! FIRST PLACE!",
+    "assets": {
+      "objects": [
+        {
+          "id": "car_blue",
+          "x": 0.3,
+          "y": 0.48,
+          "width": 0.3,
+          "height": 0.2,
+          "shape": "car_blue",
+          "colorHex": "#42A5F5",
+          "zOrder": 1
+        },
+        {
+          "id": "turbo",
+          "x": 0.74,
+          "y": 0.68,
+          "width": 0.24,
+          "height": 0.16,
+          "shape": "turbo",
+          "label": "Turbo",
+          "colorHex": "#FFD54F",
+          "zOrder": 2
+        }
+      ]
+    },
+    "params": {
+      "draggableIds": [
+        "turbo"
+      ],
+      "targetItem": "turbo",
+      "targetZone": "car_blue"
+    }
+  },
+  {
+    "id": 47,
+    "type": "TILT_FLIP",
+    "trickType": "SENSOR",
+    "question": "Help the upside-down guy!",
+    "options": [],
+    "answer": "upside_down",
+    "hint1": "Turn his world right side up.",
+    "hint2": "Flip your phone upside down!",
+    "successMessage": "MUCH BETTER! BLOOD WAS RUSHING TO HIS HEAD.",
+    "assets": {
+      "objects": [
+        {
+          "id": "boy",
+          "label": "Upside Down",
+          "shape": "boy",
+          "x": 0.5,
+          "y": 0.48,
+          "width": 0.26,
+          "height": 0.28,
+          "colorHex": "#90CAF9",
+          "visible": true
+        }
+      ]
+    },
+    "params": {
+      "direction": "upside_down",
+      "angle": 135
+    }
+  },
+  {
+    "id": 48,
+    "type": "DRAG_TEXT",
+    "trickType": "TEXT_AS_OBJECT",
+    "question": "Help red win the race!",
+    "options": [],
+    "answer": "finish",
+    "hint1": "Don't wait for the car — use the word!",
+    "hint2": "Drag the word 'red' onto Finish.",
+    "successMessage": "RED CROSSED THE LINE FIRST!",
+    "assets": {
+      "objects": [
+        {
+          "id": "finish",
+          "x": 0.76,
+          "y": 0.52,
+          "width": 0.26,
+          "height": 0.24,
+          "shape": "box",
+          "label": "Finish",
+          "colorHex": "#A5D6A7",
+          "zOrder": 1
+        },
+        {
+          "id": "car_red",
+          "x": 0.24,
+          "y": 0.52,
+          "width": 0.26,
+          "height": 0.18,
+          "shape": "car_red",
+          "colorHex": "#EF5350",
+          "zOrder": 1
+        }
+      ]
+    },
+    "params": {
+      "draggableWords": [
+        "red",
+        "race"
+      ],
+      "effect": {
+        "word": "red",
+        "target": "finish"
+      }
+    }
+  },
+  {
+    "id": 49,
+    "type": "DRAG_TEXT",
+    "trickType": "TEXT_AS_OBJECT",
+    "question": "Burn everything!",
+    "options": [],
+    "answer": "flame",
+    "hint1": "Take 'everything' literally!",
+    "hint2": "Drag the word 'everything' onto the Flame.",
+    "successMessage": "LITERALLY BURNED 'EVERYTHING'!",
+    "assets": {
+      "objects": [
+        {
+          "id": "flame",
+          "x": 0.5,
+          "y": 0.54,
+          "width": 0.28,
+          "height": 0.24,
+          "shape": "flame",
+          "zOrder": 1
+        }
+      ]
+    },
+    "params": {
+      "draggableWords": [
+        "everything",
+        "burn"
+      ],
+      "effect": {
+        "word": "everything",
+        "target": "flame"
+      }
+    }
+  },
+  {
+    "id": 50,
+    "type": "DRAG_DROP",
+    "trickType": "MISDIRECTION",
+    "question": "Didn't study, but still want an A+!",
+    "options": [],
+    "answer": {
+      "item": "cheat_sheet",
+      "to": "desk"
+    },
+    "hint1": "Look at the neighbor's smart paper!",
+    "hint2": "Drag A+ Paper onto your Desk.",
+    "successMessage": "SHH! TOP MARKS!",
+    "assets": {
+      "objects": [
+        {
+          "id": "desk",
+          "x": 0.28,
+          "y": 0.54,
+          "width": 0.28,
+          "height": 0.22,
+          "shape": "desk",
+          "label": "My Desk",
+          "colorHex": "#FFE0B2",
+          "zOrder": 1
+        },
+        {
+          "id": "cheat_sheet",
+          "x": 0.74,
+          "y": 0.54,
+          "width": 0.24,
+          "height": 0.18,
+          "shape": "paper_a_plus",
+          "label": "A+ Paper",
+          "colorHex": "#C8E6C9",
+          "zOrder": 2
+        }
+      ]
+    },
+    "params": {
+      "draggableIds": [
+        "cheat_sheet"
+      ],
+      "targetItem": "cheat_sheet",
+      "targetZone": "desk"
+    }
+  },
+  {
+    "id": 51,
+    "type": "SHAKE",
+    "trickType": "SENSOR",
+    "question": "Which house is the strongest? Test them!",
+    "options": [],
+    "answer": "shake",
+    "hint1": "Simulate an earthquake!",
+    "hint2": "Shake your phone twice!",
+    "successMessage": "BRICK HOUSE STOOD STRONG!",
+    "assets": {
+      "objects": [
+        {
+          "id": "h1",
+          "label": "Straw",
+          "shape": "house",
+          "x": 0.22,
+          "y": 0.5,
+          "width": 0.22,
+          "height": 0.22,
+          "colorHex": "#FFE082",
+          "visible": true
+        },
+        {
+          "id": "h2",
+          "label": "Wood",
+          "shape": "house",
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.22,
+          "height": 0.22,
+          "colorHex": "#A1887F",
+          "visible": true
+        },
+        {
+          "id": "h3",
+          "label": "Brick",
+          "shape": "house",
+          "x": 0.78,
+          "y": 0.5,
+          "width": 0.22,
+          "height": 0.22,
+          "colorHex": "#EF5350",
+          "visible": true
+        }
+      ]
+    },
+    "params": {
+      "threshold": 12.0,
+      "shakes": 2,
+      "debounceMs": 300
+    }
+  },
+  {
+    "id": 52,
+    "type": "INPUT_NUMBER",
+    "trickType": "MISDIRECTION",
+    "question": "You need 9 apples total. You have 6, plus 3 more in your basket. How many do you have?",
+    "options": [],
+    "answer": 9,
+    "hint1": "Add both groups together.",
+    "hint2": "6 + 3 = 9! Enter 9.",
+    "successMessage": "9 CRISP APPLES!",
+    "assets": {
+      "objects": [
+        {
+          "id": "a1",
+          "x": 0.22,
+          "y": 0.3,
+          "width": 0.2,
+          "height": 0.18,
+          "shape": "apple",
+          "zOrder": 1
+        },
+        {
+          "id": "a2",
+          "x": 0.48,
+          "y": 0.3,
+          "width": 0.2,
+          "height": 0.18,
+          "shape": "apple",
+          "zOrder": 2
+        },
+        {
+          "id": "a3",
+          "x": 0.74,
+          "y": 0.3,
+          "width": 0.2,
+          "height": 0.18,
+          "shape": "apple",
+          "zOrder": 3
+        },
+        {
+          "id": "a4",
+          "x": 0.22,
+          "y": 0.52,
+          "width": 0.2,
+          "height": 0.18,
+          "shape": "apple",
+          "zOrder": 4
+        },
+        {
+          "id": "a5",
+          "x": 0.48,
+          "y": 0.52,
+          "width": 0.2,
+          "height": 0.18,
+          "shape": "apple",
+          "zOrder": 5
+        },
+        {
+          "id": "a6",
+          "x": 0.74,
+          "y": 0.52,
+          "width": 0.2,
+          "height": 0.18,
+          "shape": "apple",
+          "zOrder": 6
+        },
+        {
+          "id": "a7",
+          "x": 0.22,
+          "y": 0.74,
+          "width": 0.2,
+          "height": 0.18,
+          "shape": "apple",
+          "zOrder": 7
+        },
+        {
+          "id": "a8",
+          "x": 0.48,
+          "y": 0.74,
+          "width": 0.2,
+          "height": 0.18,
+          "shape": "apple",
+          "zOrder": 8
+        },
+        {
+          "id": "a9",
+          "x": 0.74,
+          "y": 0.74,
+          "width": 0.2,
+          "height": 0.18,
+          "shape": "apple",
+          "zOrder": 9
+        }
+      ]
+    },
+    "params": {
+      "uiMode": "numpad",
+      "draggableObjects": true
+    }
+  },
+  {
+    "id": 53,
+    "type": "ORDERED_TAP",
+    "trickType": "MISDIRECTION",
+    "question": "Tap Red, then Yellow, then Red!",
+    "options": [],
+    "answer": [
+      "red1",
+      "yellow",
+      "red2"
+    ],
+    "hint1": "Watch the colors, not the text labels!",
+    "hint2": "Tap the Red circle, then Yellow, then Red again.",
+    "successMessage": "STROOP-PROOF REFLEXES!",
+    "assets": {
+      "objects": [
+        {
+          "id": "red1",
+          "x": 0.24,
+          "y": 0.48,
+          "width": 0.22,
+          "height": 0.18,
+          "shape": "circle",
+          "label": "Blue",
+          "colorHex": "#EF5350",
+          "zOrder": 1
+        },
+        {
+          "id": "yellow",
+          "x": 0.5,
+          "y": 0.34,
+          "width": 0.22,
+          "height": 0.18,
+          "shape": "circle",
+          "label": "Green",
+          "colorHex": "#FFEE58",
+          "zOrder": 1
+        },
+        {
+          "id": "red2",
+          "x": 0.76,
+          "y": 0.62,
+          "width": 0.22,
+          "height": 0.18,
+          "shape": "circle",
+          "label": "Yellow",
+          "colorHex": "#EF5350",
+          "zOrder": 1
+        }
+      ]
+    },
+    "params": {
+      "order": [
+        "red1",
+        "yellow",
+        "red2"
+      ]
+    }
+  },
+  {
+    "id": 54,
+    "type": "TWO_FINGER",
+    "trickType": "GESTURE",
+    "question": "How do you get through? Open the curtains!",
+    "options": [],
+    "answer": "spread",
+    "hint1": "Use two fingers on the curtains.",
+    "hint2": "Spread two fingers apart to open the curtains!",
+    "successMessage": "PATHWAY WIDE OPEN!",
+    "assets": {
+      "objects": [
+        {
+          "id": "curtain_l",
+          "label": "Curtain",
+          "shape": "curtain",
+          "x": 0.32,
+          "y": 0.48,
+          "width": 0.34,
+          "height": 0.52,
+          "colorHex": "#AB47BC",
+          "visible": true
+        },
+        {
+          "id": "curtain_r",
+          "label": "Curtain",
+          "shape": "curtain",
+          "x": 0.68,
+          "y": 0.48,
+          "width": 0.34,
+          "height": 0.52,
+          "colorHex": "#AB47BC",
+          "visible": true
+        }
+      ]
+    },
+    "params": {
+      "mode": "spread",
+      "targetScale": 1.8
+    }
+  },
+  {
+    "id": 55,
+    "type": "INPUT_NUMBER",
+    "trickType": "MISDIRECTION",
+    "question": "How many real eggs are there (if 2 out of 7 are painted rocks)?",
+    "options": [],
+    "answer": 5,
+    "hint1": "Subtract the fake rock eggs!",
+    "hint2": "7 - 2 = 5 real eggs. Enter 5.",
+    "successMessage": "5 REAL EGGS, 0 BROKEN TEETH!",
+    "assets": {
+      "objects": [
+        {
+          "id": "e1",
+          "x": 0.2,
+          "y": 0.35,
+          "width": 0.18,
+          "height": 0.18,
+          "shape": "egg",
+          "zOrder": 1
+        },
+        {
+          "id": "e2",
+          "x": 0.4,
+          "y": 0.35,
+          "width": 0.18,
+          "height": 0.18,
+          "shape": "rock",
+          "zOrder": 2
+        },
+        {
+          "id": "e3",
+          "x": 0.6000000000000001,
+          "y": 0.35,
+          "width": 0.18,
+          "height": 0.18,
+          "shape": "egg",
+          "zOrder": 3
+        },
+        {
+          "id": "e4",
+          "x": 0.8,
+          "y": 0.35,
+          "width": 0.18,
+          "height": 0.18,
+          "shape": "egg",
+          "zOrder": 4
+        },
+        {
+          "id": "e5",
+          "x": 0.2,
+          "y": 0.61,
+          "width": 0.18,
+          "height": 0.18,
+          "shape": "rock",
+          "zOrder": 5
+        },
+        {
+          "id": "e6",
+          "x": 0.4,
+          "y": 0.61,
+          "width": 0.18,
+          "height": 0.18,
+          "shape": "egg",
+          "zOrder": 6
+        },
+        {
+          "id": "e7",
+          "x": 0.6000000000000001,
+          "y": 0.61,
+          "width": 0.18,
+          "height": 0.18,
+          "shape": "egg",
+          "zOrder": 7
+        }
+      ]
+    },
+    "params": {
+      "uiMode": "numpad",
+      "draggableObjects": true
+    }
+  },
+  {
+    "id": 56,
+    "type": "DRAG_DROP",
+    "trickType": "WORDPLAY",
+    "question": "Help Scissors win!",
+    "options": [],
+    "answer": {
+      "item": "scissors",
+      "to": "paper"
+    },
+    "hint1": "In Rock-Paper-Scissors, what does Scissors beat?",
+    "hint2": "Drag Scissors onto Paper!",
+    "successMessage": "SNIP SNIP! SCISSORS BEATS PAPER!",
+    "assets": {
+      "objects": [
+        {
+          "id": "rock",
+          "x": 0.26,
+          "y": 0.34,
+          "width": 0.24,
+          "height": 0.18,
+          "shape": "rock",
+          "label": "Rock",
+          "colorHex": "#B0BEC5",
+          "zOrder": 1
+        },
+        {
+          "id": "paper",
+          "x": 0.74,
+          "y": 0.34,
+          "width": 0.24,
+          "height": 0.18,
+          "shape": "paper",
+          "label": "Paper",
+          "colorHex": "#FFF9C4",
+          "zOrder": 1
+        },
+        {
+          "id": "scissors",
+          "x": 0.5,
+          "y": 0.72,
+          "width": 0.24,
+          "height": 0.18,
+          "shape": "scissors",
+          "label": "Scissors",
+          "colorHex": "#4FC3F7",
+          "zOrder": 2
+        }
+      ]
+    },
+    "params": {
+      "draggableIds": [
+        "scissors"
+      ],
+      "targetItem": "scissors",
+      "targetZone": "paper"
+    }
+  },
+  {
+    "id": 57,
+    "type": "MULTI_TAP",
+    "trickType": "GESTURE",
+    "question": "Stop the alien invasion! Tap the UFO 5 times!",
+    "options": [],
+    "answer": "ufo",
+    "hint1": "Keep blasting the UFO!",
+    "hint2": "Tap the UFO 5 times.",
+    "successMessage": "EARTH IS SAVED!",
+    "assets": {
+      "objects": [
+        {
+          "id": "ufo",
+          "x": 0.5,
+          "y": 0.44,
+          "width": 0.34,
+          "height": 0.22,
+          "shape": "ufo",
+          "label": "UFO",
+          "colorHex": "#A5D6A7",
+          "zOrder": 1
+        },
+        {
+          "id": "cow",
+          "x": 0.26,
+          "y": 0.74,
+          "width": 0.22,
+          "height": 0.16,
+          "shape": "cow",
+          "label": "Cow",
+          "colorHex": "#ECEFF1",
+          "zOrder": 1
+        }
+      ]
+    },
+    "params": {
+      "taps": 5
+    }
+  },
+  {
+    "id": 58,
+    "type": "DRAG_DROP",
+    "trickType": "MISDIRECTION",
+    "question": "Help the man use the restroom!",
+    "options": [],
+    "answer": {
+      "item": "male_sign",
+      "to": "door"
+    },
+    "hint1": "The Men's room is full — change the sign on the empty room!",
+    "hint2": "Drag the Male Sign onto the Empty Door.",
+    "successMessage": "CRISIS SOLVED! JUST SWAP THE SIGN!",
+    "assets": {
+      "objects": [
+        {
+          "id": "door",
+          "x": 0.72,
+          "y": 0.44,
+          "width": 0.28,
+          "height": 0.32,
+          "shape": "door",
+          "label": "Restroom",
+          "colorHex": "#B3E5FC",
+          "zOrder": 1
+        },
+        {
+          "id": "male_sign",
+          "x": 0.26,
+          "y": 0.62,
+          "width": 0.22,
+          "height": 0.16,
+          "shape": "circle",
+          "label": "Men",
+          "colorHex": "#42A5F5",
+          "zOrder": 2
+        }
+      ]
+    },
+    "params": {
+      "draggableIds": [
+        "male_sign"
+      ],
+      "targetItem": "male_sign",
+      "targetZone": "door"
+    }
+  },
+  {
+    "id": 59,
+    "type": "TAP",
+    "trickType": "MISDIRECTION",
+    "question": "Fix the equation: 2 x 3 = 5",
+    "options": [],
+    "answer": "plus_sign",
+    "hint1": "Replace the multiplication sign with addition!",
+    "hint2": "Tap the '+' sign!",
+    "successMessage": "2 + 3 = 5! MATH FIXED.",
+    "assets": {
+      "objects": [
+        {
+          "id": "mult_sign",
+          "x": 0.32,
+          "y": 0.46,
+          "width": 0.22,
+          "height": 0.18,
+          "shape": "box",
+          "label": "x",
+          "colorHex": "#FFCDD2",
+          "zOrder": 1
+        },
+        {
+          "id": "plus_sign",
+          "x": 0.68,
+          "y": 0.46,
+          "width": 0.22,
+          "height": 0.18,
+          "shape": "box",
+          "label": "+",
+          "colorHex": "#C8E6C9",
+          "zOrder": 1
+        }
+      ]
+    },
+    "params": {}
+  },
+  {
+    "id": 60,
+    "type": "LONG_PRESS",
+    "trickType": "GESTURE",
+    "question": "Help the frog fly!",
+    "options": [],
+    "answer": "pump",
+    "hint1": "Pump air into the balloon continuously!",
+    "hint2": "Press and hold the Pump for 1.5 seconds!",
+    "successMessage": "RIBBIT! UP, UP, AND AWAY!",
+    "assets": {
+      "objects": [
+        {
+          "id": "frog",
+          "x": 0.28,
+          "y": 0.54,
+          "width": 0.24,
+          "height": 0.2,
+          "shape": "frog",
+          "label": "Frog",
+          "colorHex": "#66BB6A",
+          "zOrder": 1
+        },
+        {
+          "id": "pump",
+          "x": 0.7,
+          "y": 0.54,
+          "width": 0.28,
+          "height": 0.2,
+          "shape": "pump",
+          "label": "Pump",
+          "colorHex": "#FF7043",
+          "zOrder": 1
+        }
+      ]
+    },
+    "params": {
+      "holdMs": 1500
+    }
+  }
+]
