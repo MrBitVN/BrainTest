@@ -1,0 +1,70 @@
+name: Build iOS IPA (Swift / SwiftUI / SpriteKit)
+
+on:
+  push:
+    branches: [ main, master ]
+    paths:
+      - 'ios/**'
+      - '.github/workflows/ios-ipa.yml'
+      - 'app/src/main/assets/**'
+  pull_request:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build-ios-ipa:
+    name: Build & Test Native iOS IPA
+    runs-on: macos-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Sync Assets & Generate Xcode Project
+        run: |
+          chmod +x ios/tools/sync_assets.sh
+          ./ios/tools/sync_assets.sh
+          cd ios
+          xcodegen generate
+
+      - name: Run iOS Unit Tests (60 Levels Parity)
+        run: |
+          cd ios
+          SIM_UDID=$(python3 -c 'import json,subprocess; d=json.loads(subprocess.check_output(["xcrun","simctl","list","devices","available","-j"])); print(next(dev["udid"] for r,devs in d["devices"].items() if "iOS" in r for dev in devs if "iPhone" in dev["name"]))')
+          echo "Using Simulator UDID: $SIM_UDID"
+          xcodebuild test \
+            -project BrainTest.xcodeproj \
+            -scheme MindTwist \
+            -destination "platform=iOS Simulator,id=$SIM_UDID" \
+            CODE_SIGNING_ALLOWED=NO
+
+      - name: Build Native iOS App (Release iphoneos)
+        run: |
+          cd ios
+          xcodebuild build \
+            -project BrainTest.xcodeproj \
+            -scheme MindTwist \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY=""
+
+      - name: Package IPA
+        run: |
+          cd ios
+          rm -rf Payload
+          mkdir -p Payload
+          cp -R build/Build/Products/Release-iphoneos/MindTwist.app Payload/
+          zip -r -y "$GITHUB_WORKSPACE/MindTwist-iOS.ipa" Payload
+          ls -lh "$GITHUB_WORKSPACE/MindTwist-iOS.ipa"
+
+      - name: Upload IPA Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: MindTwist-iOS-IPA
+          path: MindTwist-iOS.ipa
+          retention-days: 30
