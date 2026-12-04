@@ -221,11 +221,12 @@ final class DragRevealHandler: InteractionHandler {
         self.autoWinOnReveal = puzzle.params["autoWinOnReveal"]?.boolValue ?? false
         self.requireAllBlockers = puzzle.params["requireAllBlockers"]?.boolValue ?? false
         self.hideIdOnReveal = puzzle.params["hideOnReveal"]?.stringValue
-        self.targetId = puzzle.answer.stringValue ?? ""
+        let target = puzzle.answer.stringValue ?? ""
+        self.targetId = target
         if let arr = puzzle.params["blockerIds"]?.arrayValue {
             self.draggableIds = Set(arr.compactMap { $0.stringValue })
         } else {
-            self.draggableIds = Set(objs.filter { $0.visible && $0.id != targetId }.map { $0.id })
+            self.draggableIds = Set(objs.filter { $0.visible && $0.id != target }.map { $0.id })
         }
     }
 
