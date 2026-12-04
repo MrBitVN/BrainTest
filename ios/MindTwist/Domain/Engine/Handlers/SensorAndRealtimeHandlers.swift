@@ -116,16 +116,18 @@ final class DarknessHandler: InteractionHandler {
     func renderScene(puzzle: Puzzle, progressState: [String: Any], onGesture: @escaping (GestureEvent) -> Void) -> AnyView {
         let lx = progressState["lx"] as? CGFloat ?? 0.5
         let ly = progressState["ly"] as? CGFloat ?? 0.5
+        let objs = self.objects
+        let radius = self.lightRadius
         return AnyView(
             GeometryReader { geo in
                 ZStack {
-                    SceneObjectLayerView(objects: objects) { nx, ny in
+                    SceneObjectLayerView(objects: objs) { nx, ny in
                         onGesture(.tapAt(nx: nx, ny: ny))
                     }
                     Canvas { context, size in
                         var ctx = context
                         ctx.fill(Path(CGRect(origin: .zero, size: size)), with: .color(.black.opacity(0.92)))
-                        let r = min(size.width, size.height) * lightRadius
+                        let r = min(size.width, size.height) * radius
                         let center = CGPoint(x: lx * size.width, y: ly * size.height)
                         ctx.blendMode = .destinationOut
                         ctx.fill(Path(ellipseIn: CGRect(x: center.x - r, y: center.y - r, width: r * 2, height: r * 2)), with: .color(.white))
@@ -172,6 +174,7 @@ final class TwoFingerHandler: InteractionHandler {
     @MainActor
     func renderScene(puzzle: Puzzle, progressState: [String: Any], onGesture: @escaping (GestureEvent) -> Void) -> AnyView {
         let scale = progressState["scale"] as? CGFloat ?? 1.0
+        let currentMode = self.mode
         return AnyView(
             VStack {
                 SceneObjectLayerView(objects: objects)
@@ -180,8 +183,8 @@ final class TwoFingerHandler: InteractionHandler {
                         MagnificationGesture()
                             .onChanged { val in onGesture(.twoFingerZoom(scale: val)) }
                     )
-                Button(mode == "pinch" ? "Pinch Together" : "Spread Apart") {
-                    onGesture(.twoFingerZoom(scale: mode == "pinch" ? 0.5 : 2.0))
+                Button(currentMode == "pinch" ? "Pinch Together" : "Spread Apart") {
+                    onGesture(.twoFingerZoom(scale: currentMode == "pinch" ? 0.5 : 2.0))
                 }
                 .font(MindTwistFonts.heading(16))
                 .foregroundColor(MindTwistColors.inkDark)

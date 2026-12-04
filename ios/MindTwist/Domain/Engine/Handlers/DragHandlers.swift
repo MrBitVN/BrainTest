@@ -397,7 +397,8 @@ final class MergeHandler: InteractionHandler {
             currentObjects.append(SceneObject(
                 id: recipe.resultId, x: target.x, y: target.y,
                 width: 0.24, height: 0.20, shape: recipe.shape,
-                label: recipe.label, colorHex: recipe.colorHex, visible: true
+                label: recipe.label, colorHex: recipe.colorHex,
+                visible: true, enabled: true, zOrder: 0, revealedBy: nil
             ))
         }
         homePositions[recipe.resultId] = (target.x, target.y)

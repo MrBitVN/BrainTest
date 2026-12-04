@@ -114,7 +114,7 @@ struct CartoonAlphabetControl: View {
                 Text(value.isEmpty ? " " : value)
                     .font(MindTwistFonts.heading(24))
                     .foregroundColor(MindTwistColors.inkDark)
-                    .frame(minWidth: 140, height: 46)
+                    .frame(minWidth: 140, minHeight: 46)
                     .padding(.horizontal, 12)
                     .background(Color.white)
                     .clipShape(RoundedRectangle(cornerRadius: 14))
