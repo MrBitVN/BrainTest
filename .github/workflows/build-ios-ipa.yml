@@ -1,19 +1,15 @@
-name: Build iOS IPA (Swift / SwiftUI / SpriteKit)
+name: iOS IPA Build (Native Swift)
 
 on:
   push:
     branches: [ main, master ]
-    paths:
-      - 'ios/**'
-      - '.github/workflows/ios-ipa.yml'
-      - 'app/src/main/assets/**'
   pull_request:
     branches: [ main, master ]
   workflow_dispatch:
 
 jobs:
-  build-ios-ipa:
-    name: Build & Test Native iOS IPA
+  build-ipa:
+    name: Build Native Swift iOS IPA
     runs-on: macos-latest
     steps:
       - name: Checkout repository
@@ -28,17 +24,6 @@ jobs:
           ./ios/tools/sync_assets.sh
           cd ios
           xcodegen generate
-
-      - name: Run iOS Unit Tests (60 Levels Parity)
-        run: |
-          cd ios
-          SIM_UDID=$(python3 -c 'import json,subprocess; d=json.loads(subprocess.check_output(["xcrun","simctl","list","devices","available","-j"])); print(next(dev["udid"] for r,devs in d["devices"].items() if "iOS" in r for dev in devs if "iPhone" in dev["name"]))')
-          echo "Using Simulator UDID: $SIM_UDID"
-          xcodebuild test \
-            -project BrainTest.xcodeproj \
-            -scheme MindTwist \
-            -destination "platform=iOS Simulator,id=$SIM_UDID" \
-            CODE_SIGNING_ALLOWED=NO
 
       - name: Build Native iOS App (Release iphoneos)
         run: |
@@ -68,3 +53,14 @@ jobs:
           name: MindTwist-iOS-IPA
           path: MindTwist-iOS.ipa
           retention-days: 30
+
+      - name: Run iOS Unit Tests (60 Levels Parity)
+        run: |
+          cd ios
+          SIM_UDID=$(python3 -c 'import json,subprocess; d=json.loads(subprocess.check_output(["xcrun","simctl","list","devices","available","-j"])); print(next(dev["udid"] for r,devs in d["devices"].items() if "iOS" in r for dev in devs if "iPhone" in dev["name"]))')
+          echo "Using Simulator UDID: $SIM_UDID"
+          xcodebuild test \
+            -project BrainTest.xcodeproj \
+            -scheme MindTwist \
+            -destination "platform=iOS Simulator,id=$SIM_UDID" \
+            CODE_SIGNING_ALLOWED=NO
