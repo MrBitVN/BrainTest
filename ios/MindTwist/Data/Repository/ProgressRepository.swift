@@ -11,7 +11,7 @@ protocol ProgressRepository: AnyObject {
     func unlockHintTier(levelId: Int, targetTier: Int, cost: Int) -> Bool
     func skipLevel(levelId: Int, nextLevelId: Int?, cost: Int) -> Bool
     func addBulbs(_ amount: Int)
-    func setSoundEnabled(_ enabled: BooleanLiteralType)
+    func setSoundEnabled(_ enabled: Bool)
     func setVibrationEnabled(_ enabled: Bool)
     func setRemoveAds(_ enabled: Bool)
     func resetProgress()

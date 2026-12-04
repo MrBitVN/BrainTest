@@ -123,11 +123,12 @@ final class DarknessHandler: InteractionHandler {
                         onGesture(.tapAt(nx: nx, ny: ny))
                     }
                     Canvas { context, size in
-                        context.fill(Path(CGRect(origin: .zero, size: size)), with: .color(.black.opacity(0.92)))
+                        var ctx = context
+                        ctx.fill(Path(CGRect(origin: .zero, size: size)), with: .color(.black.opacity(0.92)))
                         let r = min(size.width, size.height) * lightRadius
                         let center = CGPoint(x: lx * size.width, y: ly * size.height)
-                        context.blendMode = .destinationOut
-                        context.fill(Path(ellipseIn: CGRect(x: center.x - r, y: center.y - r, width: r * 2, height: r * 2)), with: .color(.white))
+                        ctx.blendMode = .destinationOut
+                        ctx.fill(Path(ellipseIn: CGRect(x: center.x - r, y: center.y - r, width: r * 2, height: r * 2)), with: .color(.white))
                     }
                     .compositingGroup()
                     .allowsHitTesting(false)

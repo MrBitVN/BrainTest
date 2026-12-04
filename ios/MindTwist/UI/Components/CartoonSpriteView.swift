@@ -96,11 +96,12 @@ struct CartoonSpriteView: View {
                 }
             } else {
                 Canvas { context, size in
+                    var ctx = context
                     let w = size.width
                     let h = size.height
                     let shadowRect = CGRect(x: w * 0.14, y: h * 0.84, width: w * 0.72, height: h * 0.14)
-                    context.fill(Path(ellipseIn: shadowRect), with: .color(.black.opacity(0.12)))
-                    drawVectorShape(context: &context, shape: shapeKey, label: obj.label, w: w, h: h, fill: fill, ink: strokeColor, sw: strokeWidth)
+                    ctx.fill(Path(ellipseIn: shadowRect), with: .color(.black.opacity(0.12)))
+                    drawVectorShape(context: &ctx, shape: shapeKey, label: obj.label, w: w, h: h, fill: fill, ink: strokeColor, sw: strokeWidth)
                 }
             }
         }

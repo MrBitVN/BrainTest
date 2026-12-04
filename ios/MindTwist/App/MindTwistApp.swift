@@ -17,8 +17,7 @@ struct MindTwistApp: App {
         WindowGroup {
             NavigationStack(path: $path) {
                 HomeView(
-                    currentLevelId: container.progressRepository.progress.currentLevelId,
-                    bulbs: container.progressRepository.progress.bulbs,
+                    progressRepository: container.progressRepository,
                     onPlayClick: { path.append(AppRoute.game(levelId: -1)) },
                     onLevelsClick: { path.append(AppRoute.levels) },
                     onSettingsClick: { path.append(AppRoute.settings) }
@@ -44,7 +43,7 @@ struct MindTwistApp: App {
                         let puzzles = (try? container.puzzleRepository.getPuzzles()) ?? []
                         LevelSelectView(
                             puzzles: puzzles,
-                            progress: container.progressRepository.progress,
+                            progressRepository: container.progressRepository,
                             onSelectLevel: { id in
                                 path.append(AppRoute.game(levelId: id))
                             },

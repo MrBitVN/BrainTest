@@ -3,13 +3,14 @@ import SwiftUI
 
 struct LevelSelectView: View {
     let puzzles: [Puzzle]
-    let progress: UserProgress
+    @ObservedObject var progressRepository: UserDefaultsProgressRepository
     let onSelectLevel: (Int) -> Void
     let onBack: () -> Void
 
     private let columns = Array(repeating: GridItem(.flexible(), spacing: 10), count: 4)
 
     var body: some View {
+        let progress = progressRepository.progress
         NotebookPageContainer {
             VStack(spacing: 12) {
                 HStack {

@@ -2,13 +2,14 @@
 import SwiftUI
 
 struct HomeView: View {
-    let currentLevelId: Int
-    let bulbs: Int
+    @ObservedObject var progressRepository: UserDefaultsProgressRepository
     let onPlayClick: () -> Void
     let onLevelsClick: () -> Void
     let onSettingsClick: () -> Void
 
     var body: some View {
+        let currentLevelId = progressRepository.progress.currentLevelId
+        let bulbs = progressRepository.progress.bulbs
         NotebookPageContainer {
             VStack(spacing: 16) {
                 // Top Bar: Settings, Levels, Bulbs
