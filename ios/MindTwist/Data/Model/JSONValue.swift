@@ -1,4 +1,5 @@
 // Mirrors: kotlinx.serialization.json.JsonElement helpers in Android
+import CoreGraphics
 import Foundation
 
 enum JSONValue: Codable, Equatable, Hashable {
