@@ -28,6 +28,7 @@ jobs:
       - name: Build Native iOS App (Release iphoneos)
         run: |
           cd ios
+          set +e
           xcodebuild build \
             -project BrainTest.xcodeproj \
             -scheme MindTwist \
@@ -37,7 +38,17 @@ jobs:
             -derivedDataPath build \
             CODE_SIGNING_ALLOWED=NO \
             CODE_SIGNING_REQUIRED=NO \
-            CODE_SIGN_IDENTITY=""
+            CODE_SIGN_IDENTITY="" 2>&1 | tee xcodebuild.log
+          STATUS=${PIPESTATUS[0]}
+          if [ $STATUS -ne 0 ]; then
+            grep -E "error:|fatal error:" xcodebuild.log | head -n 15 | while IFS= read -r line; do
+              echo "::error::$line"
+            done
+            tail -n 15 xcodebuild.log | while IFS= read -r line; do
+              echo "::notice::$line"
+            done
+            exit $STATUS
+          fi
 
       - name: Package IPA
         run: |
